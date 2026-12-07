@@ -30,3 +30,11 @@ A genuine finding in this area looks like: "the permission gate can be bypassed 
 ## Supported versions
 
 No version has been released yet. This section will be updated once the project reaches its first tagged release.
+
+## Independent audit status
+
+The [M6-06 handoff](docs/security-audit/README.md) pins the review candidate,
+source boundaries and proposed engagement criteria. It is maintainer-prepared,
+not an external audit report: no independent reviewer or security sign-off is
+recorded yet. Passing existing tests does not close this gate or the separate
+network-traffic and document-locality verification tasks.

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "preparedDate": "2026-12-07",
+  "candidateRevision": "70df16544cb1b9f8cb1399345e2f319113d765e1",
+  "candidateGitTree": "a6790328d7dd2d2175a4773b7d1c19445c60166f",
+  "releaseStatus": "unreleased candidate",
+  "independentReviewStatus": "not_started",
+  "reviewer": null,
+  "report": null,
+  "findingDisposition": null,
+  "evidenceMeaning": "Maintainer-prepared handoff only; no external audit or sign-off",
+  "sourcePaths": [
+    "Sources",
+    "Package.swift",
+    "Package.resolved",
+    "API/1.0-candidate"
+  ],
+  "integrationPaths": [
+    "Examples/LocalAgentDemo",
+    "Examples/AgentResourceProbe"
+  ],
+  "manifestSHA256": "48cf0dd046b1dfad4dfa901a09402498810499cb030ee613371ff4e6dfc431aa",
+  "resolvedDependenciesSHA256": "7f1005569e2092778ab9436109bc73191be208d44eab0ad77d45cf22ddc2e6d9",
+  "separateOpenGates": [
+    "M6-07",
+    "M6-08"
+  ],
+  "maintainerChecks": {
+    "classification": "internal scripted controls, not an external audit",
+    "command": "swift test --filter 'PromptInjectionDefenseTests|PermissionManagerTests|ToolExecutorTests|PermissionSuspensionTests|AgentRuntimeNetworkPolicyTests|NetworkPolicyGuardTests|ParallelToolTests|AuditExportTests|MultimodalInputTests'",
+    "exitCode": 0,
+    "testFunctions": 69,
+    "suites": 9,
+    "networkTrafficCapture": false,
+    "nativeSecurityAcceptance": false,
+    "localLinkTargetsVerified": 57,
+    "candidateAndDependencyHashesVerified": true
+  }
+}
