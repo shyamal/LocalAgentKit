@@ -94,3 +94,7 @@ Every protocol has a test counterpart in LocalAgentKitTesting.
 
 - ``AgentEvent``
 - ``AgentError``
+
+### Package lifecycle
+
+- <doc:VersioningAndDeprecation>

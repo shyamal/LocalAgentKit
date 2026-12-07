@@ -5,7 +5,7 @@
 This project is pre-alpha — see [`README.md`](./README.md) for current status. Two things matter more here than in most repos:
 
 1. **Check [`TASKS.md`](./TASKS.md) first.** Work is tracked as task IDs (`M1-RT-07`) grouped into milestones. If what you want to build already has an ID, use it. If it doesn't, add one in the right milestone before opening a PR — untracked work is invisible to the roadmap.
-2. **Respect the 🔒 gates.** Phase 0 has reported; Milestone 1 is active. Keep remaining measurement and release gates explicit — see [`PLANNING.md`](./PLANNING.md) §5 for why, and [`CLAUDE.md`](./CLAUDE.md) for the current gate list. If you think a gate should be crossed, say so in an issue rather than doing it in a PR.
+2. **Respect the 🔒 gates.** Phase 0 has reported; Milestone 6 hardening is active, with earlier measurement/adoption gates still tracked. Keep remaining measurement and release gates explicit — see [`PLANNING.md`](./PLANNING.md) §5 for why, and [`CLAUDE.md`](./CLAUDE.md) for the current gate list. If you think a gate should be crossed, say so in an issue rather than doing it in a PR.
 
 LocalAgentKit is licensed under the [Apache License, Version 2.0](LICENSE).
 Contributions intentionally submitted for inclusion are covered by its contribution
@@ -67,6 +67,14 @@ Swift 6, strict concurrency, complete checking. No `@unchecked Sendable`, no sil
 - Every new protocol needs a mock in `LocalAgentKitTesting`. Every new observable runtime state needs an `AgentEvent`.
 - Before opening a PR, run the checks above plus the layering grep. If Claude Code is available, `/pr-check` runs the full definition-of-done gate.
 - Tick the task's checkbox in `TASKS.md` in the same PR that completes it.
+
+## Versioning and deprecation
+
+Apply the [package policy](Documentation/LocalAgentKitCore.docc/VersioningAndDeprecation.md)
+and state version impact in each PR. New stable deprecations require a minor release;
+incompatible stable changes require a major. Before 1.0, breaking changes require a new
+minor and migration notes. A policy document or merged PR does not freeze API or publish
+a tag. Use the [release checklist](docs/release-checklist.md) for release proposals.
 
 ## Security
 
