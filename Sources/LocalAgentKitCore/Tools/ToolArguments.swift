@@ -16,11 +16,12 @@ public struct ToolArguments: Sendable, Hashable, Codable {
     if case .string(let value) = values[name] { value } else { nil }
   }
 
-  /// Accepts a whole-number double, since models emit `3.0` as readily as `3`.
+  /// Accepts a whole-number double in Int range, since models emit `3.0` as readily as `3`.
+  /// Fractional, nonfinite and out-of-range doubles return nil.
   public func int(_ name: String) -> Int? {
     switch values[name] {
     case .int(let value): value
-    case .double(let value) where value.rounded() == value && value.isFinite: Int(value)
+    case .double(let value): Int(exactly: value)
     default: nil
     }
   }
@@ -51,7 +52,7 @@ public struct ToolArguments: Sendable, Hashable, Codable {
     case .bool(let value): String(value)
     case .int(let value): String(value)
     case .double(let value):
-      value.rounded() == value && value.isFinite ? String(Int(value)) : String(value)
+      Int(exactly: value).map(String.init) ?? String(value)
     case .string(let value): "\"\(value)\""
     case .array(let items): "[" + items.map(render).joined(separator: ",") + "]"
     case .object(let object):

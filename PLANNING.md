@@ -633,6 +633,18 @@ Builds warning-free under strict concurrency · unit-tested with mocks · no new
 
 ---
 
+### Public API review (M6-01)
+
+The 2026-12-07 access-level review retains 1,174 source-authored public library
+declarations across seven products. Permission policy plumbing, subscriber diagnostics
+and summary-prefix wording are internal. Public numeric conversion/signature helpers
+and bound-value rendering no longer trap on out-of-range doubles.
+
+The compiler/SDK-specific inventory and file-level retention/migration decisions live in
+`docs/api-review/`. They are review evidence, not a 1.0 compatibility contract. Semantic
+versioning/deprecation policy and the actual API freeze remain M6-02 and M6-03. The
+AppIntents product remains an empty reserved placeholder.
+
 ## 6. Open questions
 
 Carried from the PRD's risk register plus what this plan surfaced. These need answers, not assumptions. Numbers are kept stable (tasks reference them by number) even as items resolve — resolved items stay in place, marked, rather than being renumbered or deleted.

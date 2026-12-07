@@ -28,7 +28,7 @@ public actor EventBus {
   public init() {}
 
   /// Number of currently registered event-stream continuations.
-  public var subscriberCount: Int { subscribers.count }
+  var subscriberCount: Int { subscribers.count }
 
   /// A new stream of events. It ends when the bus finishes or the consumer stops iterating.
   public func subscribe() -> AsyncStream<AgentEvent> {
