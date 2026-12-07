@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "task": "M6-04",
+  "modes": [
+    "control",
+    "lazy",
+    "prewarmed"
+  ],
+  "repetitions": 3,
+  "responsesPerProcess": 4,
+  "seed": 604,
+  "prewarmWaitMilliseconds": 2000,
+  "processTimeoutSeconds": 90,
+  "prompt": "Reply with the single word: ready.",
+  "interpretation": "Fresh caller processes, not cold system-model state. Apple owns shared assets and unloading. Prewarm dispatch is not load completion. Whole-process peaks exclude memory in other services; after-scope snapshots do not prove unloading.",
+  "acceptedResponsesAfterCaseAndWhitespaceNormalization": [
+    "ready",
+    "ready.",
+    "ready!"
+  ]
+}

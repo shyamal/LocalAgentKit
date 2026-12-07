@@ -652,6 +652,19 @@ review procedure are in `API/README.md` and the APIStability DocC guide. This is
 contract, not an ABI promise, a published release or completion of production quality gates.
 The AppIntents product remains an empty reserved placeholder.
 
+### Host performance pass (M6-04)
+
+The 2026-12-07 pinned retrieval rerun meets its exploratory host targets with unchanged
+store sources; OS/tool context differs from M3-12, so lower observed metrics are not an
+SDK optimization claim. A new native caller lifecycle protocol records construction,
+prewarm dispatch, response-only/setup-inclusive latency and process peaks. It cannot
+observe cold system-model load completion, service-wide memory or force unloading.
+
+No new cache/ANN/default policy is justified by these host observations. The initial new
+harness timing-unit failure is retained and excluded; corrected measurements and unit/replay
+guards are in `Benchmarks/ModelLifecycle` and `Benchmarks/PerformancePass`. Physical full-agent
+battery/thermal profiling remains M6-05. See `docs/production-performance-verification.md`.
+
 ## 6. Open questions
 
 Carried from the PRD's risk register plus what this plan surfaced. These need answers, not assumptions. Numbers are kept stable (tasks reference them by number) even as items resolve — resolved items stay in place, marked, rather than being renumbered or deleted.

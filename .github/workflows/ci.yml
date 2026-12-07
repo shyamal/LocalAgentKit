@@ -46,6 +46,11 @@ jobs:
           swift test --package-path Examples/MultimodalProbe
           xcrun swift-format lint --configuration .swift-format --strict --recursive Examples/MultimodalProbe/Probe Examples/MultimodalProbe/App Examples/MultimodalProbe/Tests Examples/MultimodalProbe/DeviceTests Examples/MultimodalProbe/Package.swift
 
+      - name: Model lifecycle measurement units (no native generation)
+        run: |
+          swift test --package-path Benchmarks/ModelLifecycle
+          xcrun swift-format lint --configuration .swift-format --strict --recursive Benchmarks/ModelLifecycle/Sources Benchmarks/ModelLifecycle/Tests Benchmarks/ModelLifecycle/Package.swift
+
       - name: Planning probe host (compile only, no native generation)
         run: |
           xcrun swift-format lint --configuration .swift-format --strict --recursive Examples/PlanningProbe/App
