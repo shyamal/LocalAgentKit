@@ -33,6 +33,16 @@ is authoritative; all products share one version. No release is created by M6-02
 - A security exception to the normal notice window needs a written reason and appropriate advisory;
   incompatible public changes still require a major release from 1.0 onward.
 
+## Record independent security review
+
+- Use the [M6-06 handoff](security-audit/README.md) to agree scope and an immutable
+  candidate with an independent reviewer. Record actual reviewer identity, report,
+  findings, remediation/retests, residual risks and approved disclosure references.
+- The handoff, internal tests and a blank report template are not external sign-off.
+  Keep M6-06 open until the independent review and agreed closure requirements are met.
+- Record M6-07 traffic-capture and M6-08 document-locality/export evidence separately;
+  configuration declarations and process-local network denial do not prove those metrics.
+
 ## Prepare truthful release notes
 
 - Separate compatible additions, fixes, deprecations, removals and breaking/default/platform changes.
