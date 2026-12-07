@@ -1,0 +1,8 @@
+{
+  "foundationModelsInterfaceSHA256": "d87543d6bc135e1e2da7a7b1e3807109b72cc85afdd9a32f8872808080e2746f",
+  "modelAssetRevisionCaptured": false,
+  "schemaVersion": 1,
+  "scope": "SDK surface inspected for M6-04; not a model-asset revision",
+  "sdkVersion": "27.2",
+  "unloadEvictPurgeTokens": []
+}

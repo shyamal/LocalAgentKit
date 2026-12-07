@@ -1,0 +1,299 @@
+[
+  {
+    "afterProviderScopeFootprintBytes": 8635112,
+    "constructionMilliseconds": 6055666000,
+    "firstValidResponseFromConstructionMilliseconds": 682726291000,
+    "maximumResidentBytes": 21790720,
+    "mode": "lazy",
+    "openingFootprintBytes": 2064840,
+    "peakFootprintBytes": 8749800,
+    "prewarmWaitMilliseconds": 0,
+    "repetition": 0,
+    "samples": [
+      {
+        "footprintBytes": 8274664,
+        "index": 0,
+        "milliseconds": 676540625000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8635112,
+        "index": 1,
+        "milliseconds": 178886208000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8684264,
+        "index": 2,
+        "milliseconds": 170218500000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8667880,
+        "index": 3,
+        "milliseconds": 169059458000,
+        "status": "valid",
+        "thermal": "nominal"
+      }
+    ],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 8667856,
+    "constructionMilliseconds": 2975791000,
+    "firstValidResponseFromConstructionMilliseconds": 293644418000,
+    "maximumResidentBytes": 21823488,
+    "mode": "prewarmed",
+    "openingFootprintBytes": 2048456,
+    "peakFootprintBytes": 8749776,
+    "prewarmDispatchMilliseconds": 3795834000,
+    "prewarmWaitMilliseconds": 2000,
+    "repetition": 0,
+    "samples": [
+      {
+        "footprintBytes": 8389328,
+        "index": 0,
+        "milliseconds": 233323083000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8585936,
+        "index": 1,
+        "milliseconds": 162068000000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8667856,
+        "index": 2,
+        "milliseconds": 162017709000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8700624,
+        "index": 3,
+        "milliseconds": 161925750000,
+        "status": "valid",
+        "thermal": "nominal"
+      }
+    ],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 2064840,
+    "maximumResidentBytes": 9699328,
+    "mode": "control",
+    "openingFootprintBytes": 2064840,
+    "peakFootprintBytes": 2245112,
+    "prewarmWaitMilliseconds": 0,
+    "repetition": 0,
+    "samples": [],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 8602320,
+    "constructionMilliseconds": 2949750000,
+    "firstValidResponseFromConstructionMilliseconds": 302533460000,
+    "maximumResidentBytes": 21757952,
+    "mode": "prewarmed",
+    "openingFootprintBytes": 2064840,
+    "peakFootprintBytes": 8684240,
+    "prewarmDispatchMilliseconds": 3759042000,
+    "prewarmWaitMilliseconds": 2000,
+    "repetition": 1,
+    "samples": [
+      {
+        "footprintBytes": 8323792,
+        "index": 0,
+        "milliseconds": 228361333000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8520400,
+        "index": 1,
+        "milliseconds": 163671875000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8569552,
+        "index": 2,
+        "milliseconds": 163060542000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8602320,
+        "index": 3,
+        "milliseconds": 165304708000,
+        "status": "valid",
+        "thermal": "nominal"
+      }
+    ],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 8569552,
+    "constructionMilliseconds": 3043709000,
+    "firstValidResponseFromConstructionMilliseconds": 185625292000,
+    "maximumResidentBytes": 21659648,
+    "mode": "lazy",
+    "openingFootprintBytes": 2064840,
+    "peakFootprintBytes": 8667856,
+    "prewarmWaitMilliseconds": 0,
+    "repetition": 1,
+    "samples": [
+      {
+        "footprintBytes": 8241872,
+        "index": 0,
+        "milliseconds": 182502916000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8454864,
+        "index": 1,
+        "milliseconds": 163633875000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8487632,
+        "index": 2,
+        "milliseconds": 162837834000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8569552,
+        "index": 3,
+        "milliseconds": 163242125000,
+        "status": "valid",
+        "thermal": "nominal"
+      }
+    ],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 2048456,
+    "maximumResidentBytes": 9682944,
+    "mode": "control",
+    "openingFootprintBytes": 2048456,
+    "peakFootprintBytes": 2228728,
+    "prewarmWaitMilliseconds": 0,
+    "repetition": 1,
+    "samples": [],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 8520376,
+    "constructionMilliseconds": 2897375000,
+    "firstValidResponseFromConstructionMilliseconds": 185444125000,
+    "maximumResidentBytes": 21676032,
+    "mode": "lazy",
+    "openingFootprintBytes": 2064840,
+    "peakFootprintBytes": 8618680,
+    "prewarmWaitMilliseconds": 0,
+    "repetition": 2,
+    "samples": [
+      {
+        "footprintBytes": 8225464,
+        "index": 0,
+        "milliseconds": 182489625000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8438456,
+        "index": 1,
+        "milliseconds": 163826000000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8454840,
+        "index": 2,
+        "milliseconds": 169494833000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8520376,
+        "index": 3,
+        "milliseconds": 163056375000,
+        "status": "valid",
+        "thermal": "nominal"
+      }
+    ],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 2064840,
+    "maximumResidentBytes": 9699328,
+    "mode": "control",
+    "openingFootprintBytes": 2064840,
+    "peakFootprintBytes": 2245112,
+    "prewarmWaitMilliseconds": 0,
+    "repetition": 2,
+    "samples": [],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  },
+  {
+    "afterProviderScopeFootprintBytes": 8635088,
+    "constructionMilliseconds": 2845500000,
+    "firstValidResponseFromConstructionMilliseconds": 371940835000,
+    "maximumResidentBytes": 21823488,
+    "mode": "prewarmed",
+    "openingFootprintBytes": 2064840,
+    "peakFootprintBytes": 8749776,
+    "prewarmDispatchMilliseconds": 3733625000,
+    "prewarmWaitMilliseconds": 2000,
+    "repetition": 2,
+    "samples": [
+      {
+        "footprintBytes": 8405712,
+        "index": 0,
+        "milliseconds": 237206583000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8553168,
+        "index": 1,
+        "milliseconds": 171141584000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8700624,
+        "index": 2,
+        "milliseconds": 170215375000,
+        "status": "valid",
+        "thermal": "nominal"
+      },
+      {
+        "footprintBytes": 8667856,
+        "index": 3,
+        "milliseconds": 172290208000,
+        "status": "valid",
+        "thermal": "nominal"
+      }
+    ],
+    "schemaVersion": 1,
+    "unloadSupported": false
+  }
+]

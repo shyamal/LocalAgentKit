@@ -128,3 +128,13 @@ and diff checks pass. Workload/harness/provider hashes match the measured source
 No SDK source or iOS API changed, so iOS/example/DocC builds were not repeated for
 this standalone developer-harness task. The benchmark does not run in default CI;
 only deterministic Python mechanics/artifact checks run there.
+
+## Production performance review (M6-04, 2026-12-07)
+
+The unchanged pinned workload was rerun on macOS 27.2.1. All 48 query processes and eight
+preparation processes completed, with 1,440 timed queries retained under
+`results/macos-production-pass-2026-12-07`. All applicable 5,183-passage exploratory host
+targets are met and every compact snapshot fits the default file budget. The measured store
+source hashes match M3-12; OS/Python/Swift host context differs, so this is not a causal SDK
+optimization result. See [the scoped pass](../PerformancePass/README.md) for replayable
+comparison, caller-memory interpretation, native lifecycle observations and limits.
