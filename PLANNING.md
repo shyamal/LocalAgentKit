@@ -641,11 +641,16 @@ and summary-prefix wording are internal. Public numeric conversion/signature hel
 and bound-value rendering no longer trap on out-of-range doubles.
 
 The compiler/SDK-specific inventory and file-level retention/migration decisions live in
-`docs/api-review/`. They are review evidence, not a 1.0 compatibility contract. M6-02 defines shared SemVer releases,
-pre-1.0 breaking-minor boundaries and a stable deprecation window of one subsequent minor
-and 90 days before normal major-version removal (decision 0010). The actual API freeze
-remains M6-03. The
-AppIntents product remains an empty reserved placeholder.
+`docs/api-review/`. They are review evidence, not the frozen compatibility contract.
+M6-02 defines shared SemVer releases, pre-1.0 breaking-minor boundaries and a stable
+notice window of one subsequent minor and 90 days before normal major removal (decision 0010).
+
+M6-03 freezes the 1.0 source candidate under contract `1.0-candidate-2026-12-07`, with
+separate macOS/iOS compiler baselines and actual public accessor evidence. CI flags all
+captured interface changes for review and never records baselines. The guarantee and
+review procedure are in `API/README.md` and the APIStability DocC guide. This is a source
+contract, not an ABI promise, a published release or completion of production quality gates.
+The AppIntents product remains an empty reserved placeholder.
 
 ## 6. Open questions
 

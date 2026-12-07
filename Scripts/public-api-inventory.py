@@ -14,7 +14,7 @@ MODULES = tuple('LocalAgentKit' + area for area in
                 ('Core', 'Runtime', 'Providers', 'Tools', 'SwiftUI', 'Testing', 'AppIntents'))
 
 
-def inventory(directory, source_root=ROOT / 'Sources', modules=MODULES):
+def inventory(directory, source_root=ROOT / 'Sources', modules=MODULES, include_identifiers=False):
     result = {}
     for module in modules:
         primary = directory / (module + '.symbols.json')
@@ -47,6 +47,8 @@ def inventory(directory, source_root=ROOT / 'Sources', modules=MODULES):
                                                  symbol.get('declarationFragments', [])),
                              kind=symbol['kind']['identifier'],
                              source=source.relative_to(source_root).as_posix())
+                if include_identifiers:
+                    entry['compilerIdentifier'] = symbol['identifier']['precise']
                 if symbol.get('availability'):
                     entry['availability'] = symbol['availability']
                 key = symbol['identifier']['precise']

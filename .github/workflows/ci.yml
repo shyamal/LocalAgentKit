@@ -51,6 +51,13 @@ jobs:
           xcrun swift-format lint --configuration .swift-format --strict --recursive Examples/PlanningProbe/App
           xcodebuild -project Examples/PlanningProbe/PlanningProbe.xcodeproj -scheme PlanningProbe -configuration Debug -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/planning-probe" CODE_SIGNING_ALLOWED=NO build
 
+      - name: Frozen public library API (macOS and iOS)
+        # Exact review gate, including compiler-digester accessor visibility.
+        # CI only checks; baseline recording is forbidden here.
+        run: |
+          python3 Scripts/check-public-api.py --platform macos
+          python3 Scripts/check-public-api.py --platform ios
+
       - name: Layering check
         # Fails if LocalAgentKitCore/LocalAgentKitRuntime import an Apple
         # framework. Runs before the test suite: a layering violation is a

@@ -7,6 +7,7 @@ Describe the problem and resulting behavior. Reference the task ID.
 - Version impact: none / patch / minor / major (before 1.0, identify a breaking minor).
 - Public API, defaults, platform/compiler requirements, CLI or data/report format changes:
 - Deprecation/removal and consumer migration, if applicable:
+- Frozen API checks (macOS/iOS), baseline differences and explicit compatibility rationale, if applicable:
 
 Apply the [versioning policy](https://github.com/shyamal/LocalAgentKit/blob/main/Documentation/LocalAgentKitCore.docc/VersioningAndDeprecation.md).
 A PR does not publish a release. For a release proposal, include the

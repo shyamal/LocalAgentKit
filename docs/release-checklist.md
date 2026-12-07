@@ -13,7 +13,8 @@ is authoritative; all products share one version. No release is created by M6-02
   interfaces. For 0.y.z, breaking changes require a new minor and explicit migration notes.
 - Supported deployment targets, Swift compiler/build SDK requirements and platform availability.
 - If proposing 1.0.0, evidence that M6-03's API freeze and the remaining release gates are met.
-  The M6-01 review snapshot and this policy alone do not establish release readiness.
+  The M6-03 candidate freeze alone does not establish release readiness. Run both platform
+  API checks and review differences under `API/README.md`; preserve released historical contracts.
 
 ## Review compatibility
 

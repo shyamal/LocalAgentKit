@@ -76,6 +76,16 @@ incompatible stable changes require a major. Before 1.0, breaking changes requir
 minor and migration notes. A policy document or merged PR does not freeze API or publish
 a tag. Use the [release checklist](docs/release-checklist.md) for release proposals.
 
+## Frozen API candidate
+
+The [1.0 source API candidate](Documentation/LocalAgentKitCore.docc/APIStability.md) is frozen.
+Run `python3 Scripts/check-public-api.py --platform macos` and the corresponding `--platform ios`
+check before changing exported declarations. CI checks both. Additions require review as well as
+removals; use [API/README.md](API/README.md) for the scope and explicit proposal procedure.
+Do not blindly regenerate baselines to make CI pass. Document compatibility, consumer checks and
+migration/version rationale. Freezing the candidate does not publish a release or complete the
+remaining quality/security/privacy gates.
+
 ## Security
 
 No disclosure process exists yet (task M0-09). Until then, avoid filing sensitive security issues as public GitHub issues.
