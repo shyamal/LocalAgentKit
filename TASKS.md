@@ -362,7 +362,7 @@ and the deferred developer trials remain open.
 
 ### Quality
 - [ ] **M6-04** Performance pass against the `Benchmarks/` baselines — latency, peak memory, model load/unload
-- [ ] **M6-05** Battery/thermal profiling of a full agent session on device
+- [x] **M6-05** Battery/thermal profiling of a full agent session on device *(DONE 2026-12-07: isolated Release probe, real model/RAG/conversation memory, synthetic calendar and fixture-only permission-gated RAM save. Full iPhone 15 Pro/iOS 27.3 unplugged protocol passes independent inspection: 1,206.01 seconds, 174 complete four-turn sessions/696 turns/522 tool calls/870 model calls/174 approvals, no refusals. All four phases exceed 300 seconds; stable brightness/low-power mode, foreground, known unplugged readings, largest sample gap 1.068 seconds. Battery approximately 40% to 25%: 15 percentage points observed, not energy or hourly drain. Later active phases remain serious; no critical sample. Idle includes residual elevated pressure, so no thermally cold-start or cooling-benefit claim. Raw reports, exact fixtures, source/binary/inspector hashes and conservative summaries retained in Benchmarks/AgentResources, including the failed v1 refusal attempt and v2 sustained diagnostic. Nine probe tests/Thread Sanitizer, 107 Python checks, strict format/layering/workflow lint and iPhone Release build pass; preceding unchanged SDK suite passes 909 tests/offline. No SDK/API changes.)*
 - [ ] **M6-06** External security audit (PRD §19 threat model)
 - [ ] **M6-07** Verify M10 — **zero** network requests in offline mode, proven by traffic capture, not by inspection
 - [ ] **M6-08** Verify M11 — user documents never leave the device unless explicitly exported

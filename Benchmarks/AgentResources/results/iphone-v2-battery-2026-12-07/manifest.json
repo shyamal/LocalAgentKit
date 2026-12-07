@@ -1,0 +1,27 @@
+{
+  "baseRevision": "9ff00eadefcf15fa07ea0ebabf3f97a96c9d0601",
+  "sourceState": "uncommitted M6-05 v2 fixture and diagnostics",
+  "runID": "E533BFE4-4647-48D9-97D1-12C2BF67DBE6",
+  "configuration": "Release",
+  "deviceModel": "iPhone16,1 (iPhone 15 Pro)",
+  "sourceSHA256": {
+    "Benchmarks/AgentResources/workload.json": "ec51286b69da5ed91bb0dd7e7ceae8f2a133aab12aeb01412a8fc606665ca6e6",
+    "Examples/AgentResourceProbe/App/AgentResourceProbeApp.swift": "a9f3ed8f718ef758518728e763d6729177ba48c74f081f4d1cfd120d6cf259b0",
+    "Examples/AgentResourceProbe/App/DeviceSampling.swift": "eeec00fb7d7663db5bfce04b130736298f875824ffeae94b873a3f3fc552f806",
+    "Examples/AgentResourceProbe/Package.swift": "91a7b6e9e24c2bed880ccdbff345fbbabf18805ed7d01daee7c0e13653d588bb",
+    "Examples/AgentResourceProbe/Probe/AgentSession.swift": "e7f460daad5dbe323d3b8483dc353751afc027559ccd00722d74273b514a279e",
+    "Examples/AgentResourceProbe/Probe/ResourceProbe.swift": "fa885ded805c71141d38e0e6f15d1d7bc7a82bfba55aace25b7220c8285c0eb1",
+    "Examples/AgentResourceProbe/Probe/SessionFailure.swift": "7558100303b2beba523d7fea53cfed50a5403e1540c1aac2817e299f670f98a2",
+    "Examples/AgentResourceProbe/Tests/ResourceTests.swift": "93d903b98de510be5d5225734c78c07b2122de49a8faea3422eb0a23411f752b",
+    "Examples/AgentResourceProbe/project.yml": "d93b0b414eb078b7901e5637dd253dbb9dab7f985db4182678f78d73958eb5fe",
+    "Package.resolved": "7f1005569e2092778ab9436109bc73191be208d44eab0ad77d45cf22ddc2e6d9",
+    "Package.swift": "48cf0dd046b1dfad4dfa901a09402498810499cb030ee613371ff4e6dfc431aa"
+  },
+  "sdkSwiftTreeSHA256": "a55cd418d07bf891b964d23304c94bb754e607f090e21994a4bd303d9fb8c85b",
+  "sdkTreeHashMethod": "sorted repository-relative Swift path + NUL + file bytes + NUL",
+  "executableSHA256": "cdb7cf13cdab1afb9c7353de518fbee3f6f52e205971d231ffcf88c1fa97bb6f",
+  "hostToolchain": "Xcode 27.2\nBuild version 27B52",
+  "purpose": "Complete unplugged 300-second-phase protocol; single observational battery/thermal profile",
+  "eventsSHA256": "24e5de92e9dc23555d42e1628e37cef4bf3721bac88d5d2425ce1d0a059edcb5",
+  "inspectorSHA256": "84594a0ce4d2dd589de446c85950314100e7f72ef68a4fb297fee76690718489"
+}

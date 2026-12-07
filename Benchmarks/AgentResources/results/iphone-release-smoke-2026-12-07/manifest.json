@@ -1,0 +1,26 @@
+{
+  "baseRevision": "9ff00eadefcf15fa07ea0ebabf3f97a96c9d0601",
+  "sourceState": "uncommitted M6-05 probe; file hashes identify measurement sources",
+  "sourceSHA256": {
+    "Benchmarks/AgentResources/workload.json": "bee79b3ab204da4f53758694078ee707f4efdc9e5202168f89f43fb1ddc24777",
+    "Examples/AgentResourceProbe/App/AgentResourceProbeApp.swift": "92e7a701193a260307d9fa62f35cad557cb3dc9d49c8c5fef3e1347631fb503d",
+    "Examples/AgentResourceProbe/App/DeviceSampling.swift": "eeec00fb7d7663db5bfce04b130736298f875824ffeae94b873a3f3fc552f806",
+    "Examples/AgentResourceProbe/Package.swift": "91a7b6e9e24c2bed880ccdbff345fbbabf18805ed7d01daee7c0e13653d588bb",
+    "Examples/AgentResourceProbe/Probe/AgentSession.swift": "041cc1238cf95bb385d5c357a4400d69392a81359bb40a060a7ec59b9e642a12",
+    "Examples/AgentResourceProbe/Probe/ResourceProbe.swift": "655634f0d4750468a16c53c14793328400d54395485918688d42a6eb51d69a3f",
+    "Examples/AgentResourceProbe/Tests/ResourceTests.swift": "ea7d732b1c6bb370eccf411f3247c6a30a81ac7fcd7f2365cc86e1e9f21bec78",
+    "Examples/AgentResourceProbe/project.yml": "d93b0b414eb078b7901e5637dd253dbb9dab7f985db4182678f78d73958eb5fe",
+    "Package.resolved": "7f1005569e2092778ab9436109bc73191be208d44eab0ad77d45cf22ddc2e6d9",
+    "Package.swift": "48cf0dd046b1dfad4dfa901a09402498810499cb030ee613371ff4e6dfc431aa"
+  },
+  "sdkSwiftTreeSHA256": "a55cd418d07bf891b964d23304c94bb754e607f090e21994a4bd303d9fb8c85b",
+  "sdkTreeHashMethod": "sorted repository-relative Swift path + NUL + file bytes + NUL",
+  "executableSHA256": "6b4f650ad2cc4fae9f25078e43e86a55515691184ab656be3a4314a8126851f5",
+  "configuration": "Release",
+  "deviceModel": "iPhone16,1 (iPhone 15 Pro)",
+  "hostToolchain": "Xcode 27.2\nBuild version 27B52",
+  "swift": "Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)\nTarget: arm64-apple-macosx27.2.0",
+  "runID": "B632E102-965F-40DA-9EC6-E9D912BB8459",
+  "purpose": "Short native functional smoke only; not battery or latency baseline",
+  "eventsSHA256": "d1497bc35b73576fd27d47223b253ede9ba63ab256ef52f80f5d56a86bb5749d"
+}
