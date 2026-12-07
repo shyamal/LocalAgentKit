@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "phases": [
+    "idle",
+    "agent1",
+    "agent2",
+    "agent3"
+  ],
+  "batterySecondsPerPhase": 300,
+  "sampleSeconds": 1,
+  "sessionPauseSeconds": 1,
+  "meeting": "Synthetic Community garden meeting: 2026-12-08 at 10:00 UTC, duration 30 minutes.",
+  "notes": "Community garden meeting: bring the blue watering can. Water the seedlings, check the soil and label the pots.",
+  "goals": [
+    "Read synthetic meeting",
+    "Find synthetic notes",
+    "Create synthetic checklist",
+    "Save synthetic checklist"
+  ],
+  "diagnosticSecondsPerPhase": 60
+}

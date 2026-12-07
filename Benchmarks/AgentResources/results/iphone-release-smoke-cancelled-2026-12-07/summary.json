@@ -1,0 +1,42 @@
+{
+  "runID": "F3547FEF-81B1-488F-AEE0-C330D6F6464A",
+  "complete": false,
+  "batteryEligible": false,
+  "ineligibleReasons": [
+    "incomplete run",
+    "short smoke protocol",
+    "brightness unknown or changed",
+    "idle: insufficient duration",
+    "agent1: insufficient duration",
+    "agent2: insufficient duration",
+    "agent3: insufficient duration",
+    "agent3: sampling gap"
+  ],
+  "phases": {
+    "idle": {
+      "sessions": 0,
+      "seconds": 15.553482541668927,
+      "peakCallerFootprintBytes": 13420144,
+      "thermalStates": [
+        "nominal"
+      ]
+    },
+    "agent1": {
+      "sessions": 4,
+      "seconds": 21.35059483333316,
+      "peakCallerFootprintBytes": 16500360,
+      "thermalStates": [
+        "nominal"
+      ]
+    },
+    "agent2": {
+      "sessions": 1,
+      "seconds": 8.394875458339811,
+      "peakCallerFootprintBytes": 16123528,
+      "thermalStates": [
+        "nominal"
+      ]
+    }
+  },
+  "limits": "Single observational run; coarse battery readings are not energy. Caller footprint excludes model services. Idle is context, not a causal subtraction. No hourly extrapolation or unload claim."
+}

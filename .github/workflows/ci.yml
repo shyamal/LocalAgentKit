@@ -46,6 +46,12 @@ jobs:
           swift test --package-path Examples/MultimodalProbe
           xcrun swift-format lint --configuration .swift-format --strict --recursive Examples/MultimodalProbe/Probe Examples/MultimodalProbe/App Examples/MultimodalProbe/Tests Examples/MultimodalProbe/DeviceTests Examples/MultimodalProbe/Package.swift
 
+      - name: Full agent resource probe checks (scripted model, no device)
+        run: |
+          swift test --package-path Examples/AgentResourceProbe
+          xcrun swift-format lint --configuration .swift-format --strict --recursive Examples/AgentResourceProbe/Probe Examples/AgentResourceProbe/App Examples/AgentResourceProbe/Tests Examples/AgentResourceProbe/Package.swift
+          xcodebuild -project Examples/AgentResourceProbe/AgentResourceProbe.xcodeproj -scheme AgentResourceProbe -configuration Release -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/agent-resource-probe" CODE_SIGNING_ALLOWED=NO build
+
       - name: Model lifecycle measurement units (no native generation)
         run: |
           swift test --package-path Benchmarks/ModelLifecycle

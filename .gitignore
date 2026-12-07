@@ -30,3 +30,7 @@ Examples/EmbeddingProbe/**/xcuserdata/
 # Isolated multimodal resource probe
 Examples/MultimodalProbe/.build*/
 Examples/MultimodalProbe/**/xcuserdata/
+
+# Full agent resource probe
+Examples/AgentResourceProbe/.build*/
+Examples/AgentResourceProbe/**/xcuserdata/
