@@ -356,7 +356,7 @@ and the deferred developer trials remain open.
 ## Milestone 6 — v1.0 Production SDK
 
 ### API stability
-- [ ] **M6-01** Full public API review; mark internal surfaces `internal`
+- [x] **M6-01** Full public API review; mark internal surfaces `internal` *(DONE 2026-12-07: reviewed source-authored exported declarations across all seven library products; retained inventory has 1,174 declarations, including extension/conformance/availability metadata and an empty AppIntents placeholder. PermissionManager/init/authorize, EventBus.subscriberCount and ExtractiveSummarizer.header are internal; migration guidance records these pre-freeze source breaks. Out-of-range numeric access/signature/prompt conversions now avoid Int traps. Full/offline suites 909 functions, focused TSan 35, Python 86, plain-import consumer examples, generic iOS build, strict format/layering/DocC pass. Core/Runtime coverage 98.82%, unchanged. This is a compiler/SDK-specific API-shape review, not an ABI freeze or stability guarantee; M6-02/03 remain open. Evidence: docs/api-review/README.md and verification.md.)*
 - [ ] **M6-02** Semantic versioning policy + deprecation strategy
 - [ ] **M6-03** Freeze public API; document the stability guarantee
 

@@ -182,7 +182,7 @@ enum PromptText {
     case .bool(let flag): String(flag)
     case .int(let number): String(number)
     case .double(let number):
-      number.rounded() == number && number.isFinite ? String(Int(number)) : String(number)
+      Int(exactly: number).map(String.init) ?? String(number)
     case .string(let text): text
     case .array(let items): "[" + items.map(render).joined(separator: ", ") + "]"
     case .object(let object):

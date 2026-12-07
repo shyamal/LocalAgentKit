@@ -13,7 +13,7 @@ public protocol ConversationSummarizer: Sendable {
 /// keeps what was asked and which tools ran, and does not paraphrase.
 public struct ExtractiveSummarizer: ConversationSummarizer {
   /// Prefix marking a summary as shortened older conversation rather than new user input.
-  public static let header = "Summary of earlier conversation (older turns were shortened):"
+  static let header = "Summary of earlier conversation (older turns were shortened):"
 
   /// Creates a local summarizer that does not call a model.
   public init() {}
