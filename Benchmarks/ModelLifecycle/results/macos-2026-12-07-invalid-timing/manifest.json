@@ -1,0 +1,41 @@
+{
+  "binarySHA256": "d882f9e16d263c84bf995f3ec5010541b3650e96196895c0d28d1db21f8a4e44",
+  "host": {
+    "architecture": "arm64",
+    "cpu": "Apple M5 Max",
+    "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+    "swift": "Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)\nTarget: arm64-apple-macosx27.2.0"
+  },
+  "schemaVersion": 1,
+  "scope": "Native synthetic prompt; no user data. Caller peaks are not total model memory.",
+  "sdkCommit": "9ff00eadefcf15fa07ea0ebabf3f97a96c9d0601",
+  "sourceSHA256": {
+    "Benchmarks/ModelLifecycle/Package.swift": "f49a32282a08a6577755eaf5e9f80aacc646b5cf86231d232eb1f08b7660e4d2",
+    "Benchmarks/ModelLifecycle/Sources/ModelLifecycle/main.swift": "2a8d2c9bf5be85867613c541011fb4b90936048b139db9f5616984486f14475a",
+    "Benchmarks/ModelLifecycle/run.py": "d69249c7279f9d5d7a8d39accffa122d4b95853ff1c530f381465d21e84b0152",
+    "Sources/LocalAgentKitProviders/FoundationModel/FoundationModelProvider.swift": "a94dfa755531a91b4af600b5c20802447a1a5766fa50e7a123dbb745877959b0",
+    "Sources/LocalAgentKitProviders/FoundationModel/FoundationModelSessionAdapter.swift": "4e82ecf0440c84583557cec17bf8396404906042b87302b009b3a35079ce7a2a"
+  },
+  "workload": {
+    "acceptedResponsesAfterCaseAndWhitespaceNormalization": [
+      "ready",
+      "ready.",
+      "ready!"
+    ],
+    "interpretation": "Fresh caller processes, not cold system-model state. Apple owns shared assets and unloading. Prewarm dispatch is not load completion. Whole-process peaks exclude memory in other services; after-scope snapshots do not prove unloading.",
+    "modes": [
+      "control",
+      "lazy",
+      "prewarmed"
+    ],
+    "prewarmWaitMilliseconds": 2000,
+    "processTimeoutSeconds": 90,
+    "prompt": "Reply with the single word: ready.",
+    "repetitions": 3,
+    "responsesPerProcess": 4,
+    "schemaVersion": 1,
+    "seed": 604,
+    "task": "M6-04"
+  },
+  "workloadSHA256": "ea26e37be06d42ce335f8111947db5c71e1007ba91a7c6cdc57a9f7a7d79229e"
+}

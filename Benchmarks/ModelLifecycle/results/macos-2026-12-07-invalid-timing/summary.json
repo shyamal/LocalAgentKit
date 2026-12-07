@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "groups": [
+    {
+      "firstResponseP50Milliseconds": null,
+      "firstResponseP95Milliseconds": null,
+      "firstResponseSamples": 0,
+      "inclusiveFirstResponseP50Milliseconds": null,
+      "laterResponseP50Milliseconds": null,
+      "laterResponseP95Milliseconds": null,
+      "laterResponseSamples": 0,
+      "maximumResidentBytes": 9699328,
+      "mode": "control",
+      "peakFootprintBytes": 2245112,
+      "processes": 3,
+      "validProcesses": 3
+    },
+    {
+      "firstResponseP50Milliseconds": 182502916000,
+      "firstResponseP95Milliseconds": 676540625000,
+      "firstResponseSamples": 3,
+      "inclusiveFirstResponseP50Milliseconds": 185625292000,
+      "laterResponseP50Milliseconds": 163826000000,
+      "laterResponseP95Milliseconds": 178886208000,
+      "laterResponseSamples": 9,
+      "maximumResidentBytes": 21790720,
+      "mode": "lazy",
+      "peakFootprintBytes": 8749800,
+      "processes": 3,
+      "validProcesses": 3
+    },
+    {
+      "firstResponseP50Milliseconds": 233323083000,
+      "firstResponseP95Milliseconds": 237206583000,
+      "firstResponseSamples": 3,
+      "inclusiveFirstResponseP50Milliseconds": 302533460000,
+      "laterResponseP50Milliseconds": 163671875000,
+      "laterResponseP95Milliseconds": 172290208000,
+      "laterResponseSamples": 9,
+      "maximumResidentBytes": 21823488,
+      "mode": "prewarmed",
+      "peakFootprintBytes": 8749776,
+      "processes": 3,
+      "validProcesses": 3
+    }
+  ],
+  "interpretation": "Fresh caller processes, not cold system-model state. Apple owns shared assets and unloading. Prewarm dispatch is not load completion. Whole-process peaks exclude memory in other services; after-scope snapshots do not prove unloading.",
+  "schemaVersion": 1,
+  "unloadSupported": false
+}

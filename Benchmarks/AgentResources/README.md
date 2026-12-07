@@ -117,3 +117,15 @@ formatting, layering and workflow lint. Coverage is Core 99.80%, Runtime 98.49%,
 combined 98.82% (3,936/3,983 lines), above the 80% gate and 0.03 percentage points
 below the previously reported combined 98.85%; SDK sources remain unchanged.
 Retained raw hashes and the accepted full-protocol summary replay exactly.
+
+### Combined-branch conflict verification
+
+Merged main's M6-04 performance pass into this branch, retaining both CI jobs
+and both completed task records. The combined warning-free build, 909 SDK tests
+and network-denied suite, nine probe functions, two lifecycle functions and 118
+Python checks pass, along with strict formatting, layering and workflow lint.
+Coverage is Core 99.80%, Runtime 98.43%, combined 98.77% (3,934/3,983 lines),
+above the 80% gate; combined coverage is 0.05 points below the previous PR check
+(98.82%), with Runtime 0.06 points lower and Core unchanged. SDK and measured
+probe source hashes remain identical to the accepted device report. Native
+measurements were not repeated for this CI/task-record conflict resolution.
