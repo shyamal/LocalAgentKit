@@ -98,3 +98,4 @@ Every protocol has a test counterpart in LocalAgentKitTesting.
 ### Package lifecycle
 
 - <doc:VersioningAndDeprecation>
+- <doc:APIStability>

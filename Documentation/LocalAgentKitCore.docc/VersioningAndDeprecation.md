@@ -3,7 +3,8 @@
 LocalAgentKit uses Semantic Versioning 2.0.0 for published package releases. All library
 products and the evaluation executable share one package version and Git tag. A milestone
 label is a roadmap target, not a released version. This policy does not publish a release
-or freeze today's API; M6-03 owns the reviewed 1.0 stability boundary.
+or declare production readiness. The 1.0 source candidate is now frozen under
+<doc:APIStability>; stable release guarantees begin with an actual published 1.0 version.
 
 As checked on 2026-12-07, the repository has no version tags or GitHub releases. Until a
 release exists, pin a reviewed commit for reproducibility. Changes on main are development
