@@ -641,8 +641,10 @@ and summary-prefix wording are internal. Public numeric conversion/signature hel
 and bound-value rendering no longer trap on out-of-range doubles.
 
 The compiler/SDK-specific inventory and file-level retention/migration decisions live in
-`docs/api-review/`. They are review evidence, not a 1.0 compatibility contract. Semantic
-versioning/deprecation policy and the actual API freeze remain M6-02 and M6-03. The
+`docs/api-review/`. They are review evidence, not a 1.0 compatibility contract. M6-02 defines shared SemVer releases,
+pre-1.0 breaking-minor boundaries and a stable deprecation window of one subsequent minor
+and 90 days before normal major-version removal (decision 0010). The actual API freeze
+remains M6-03. The
 AppIntents product remains an empty reserved placeholder.
 
 ## 6. Open questions

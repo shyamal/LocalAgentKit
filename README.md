@@ -93,7 +93,9 @@ for setup and troubleshooting.
 
 In Xcode, add `https://github.com/shyamal/LocalAgentKit.git` as a package dependency
 and select the `main` branch. For reproducible builds, pin a reviewed commit.
-There is no versioned release to select yet.
+There is no versioned release to select yet. The
+[versioning and deprecation policy](Documentation/LocalAgentKitCore.docc/VersioningAndDeprecation.md)
+defines future release rules; the 1.0 API freeze is still pending.
 
 Select the products you need; there is no umbrella `LocalAgentKit` module.
 
