@@ -1,0 +1,109 @@
+# Document-locality verification — M6-08 / M11
+
+Status: **selected SDK dataflow boundaries verified with synthetic canaries;
+full M11 not verified**. M6-07 remains open as requested. These checks do not
+replace traffic capture, OS-service attribution, independent security review or
+physical host-app privacy acceptance. No real user documents are read or exported.
+
+## Scope and observed flow
+
+The standalone test package imports the existing SDK as a consumer, without
+changing public APIs, defaults or library sources. Each test uses a fresh private
+mode-0700 temporary fixture directory and a random ASCII canary. Real local vector,
+SwiftData conversation and note stores are used. The embedding/model callbacks and
+permission decisions are local recording test actors, not native inference or a
+human approval UI. Models return fixed test answers so the boundary is deterministic.
+
+```mermaid
+flowchart LR
+  A[Synthetic local text file] --> B[Loader and ingestion]
+  B --> C[Local vector snapshot]
+  C --> D[Document search]
+  D --> E[Tool result and events]
+  E --> F[Model request]
+  F --> G[Answer and conversation memory]
+  G -->|explicit checkpoint| H[SwiftData conversation store]
+```
+
+| Check | Evidence | Boundary it does not prove |
+|---|---|---|
+| Canary ingestion, retrieval and response | Real FileVectorStore stores/reopens the passage; recording embedding/model, tool event and conversation memory receive the canary. Original source bytes are unchanged during the run. | Content is copied into model requests/events by design; trusted providers, consumers and native services are not isolated by this test. |
+| Denied note save | Real CreateNoteTool through AgentRuntime is denied; fixture files are unchanged, no sensitive execution entry is created and no model call occurs. | The approval UI/gate is programmatic. Direct calls to tool implementations bypass runtime authorization by design. |
+| Approved save and argument export | NoteStore persists the body. Default audit bytes omit the canary; explicit includeArguments returns it. Neither export call changes the fixture inventory. A separate host file-write action creates the export. | Audit argument export is not a general document-export consent UI, nor proof that all logs/exports redact all content. |
+| Explicit conversation checkpoint | recordTurn alone creates no checkpoint record; checkpoint persists the canary. Reset clears RAM but leaves the checkpoint; delete removes the logical checkpoint. | Logical deletion does not establish physical erasure, removal from WAL/backups or deletion of other derived copies. |
+| Declared remote component admission | .never rejects a network-declaring model and conversation backend with the exact component error before their callbacks receive a request. | Component declarations are trusted contracts, not a firewall. This does not test dishonest providers or transitive custom-tool I/O. |
+| Non-file storage URL admission | FileVectorStore, SwiftDataConversationStore and NoteStore reject synthetic https URLs before opening them. | A file URL can still use provider-backed, network-mounted, synced or backed-up storage. |
+
+Deleting the source file after ingestion does not delete the explicitly persisted
+vector passage: the reopened snapshot still contains the canary. Document locality
+is not single-copy storage or automatic deletion. A host must account for derived
+vectors, memory, answers, notes, event consumers and audit arguments as content.
+
+## Export semantics and ownership
+
+The audit export API returns bytes; it does not choose a destination, write a file
+or upload. Argument inclusion requires an explicit API option. That option is a
+host decision, not evidence of informed end-user consent. Similarly, configuring a
+network-capable model/storage backend is a host boundary; the SDK cannot contain
+arbitrary code supplied by its host. Default export can still contain identifying
+metadata even when arguments are omitted. See [audit retention/export decision](../../docs/decisions/0008-audit-retention-and-export.md).
+
+The source configures [SwiftData conversation storage](../../Sources/LocalAgentKitProviders/SwiftDataConversationStore/SwiftDataConversationStore.swift)
+with cloudKitDatabase .none. That source setting is useful evidence, not proof
+about OS backups, shared containers or other app code. File-based stores likewise
+delegate authorization, volume placement, protection and single-writer ownership
+to the host. Fixture inventories observe only the fixture tree; they are not a
+whole-filesystem write trace. Fixtures are cleaned up, without a secure-erasure claim.
+
+## Reproduce
+
+```bash
+swift test --package-path Benchmarks/DocumentLocality
+swift test --package-path Benchmarks/DocumentLocality --sanitize=thread
+xcrun swift-format lint --configuration .swift-format --strict --recursive \
+  Benchmarks/DocumentLocality/Tests Benchmarks/DocumentLocality/Package.swift
+```
+
+After a normal build, the same six checks can run with test-process socket
+networking denied on macOS:
+
+```bash
+/usr/bin/sandbox-exec -p '(version 1) (allow default) (deny network*)' \
+  /usr/bin/env -u LOCALAGENTKIT_DEVICE_TESTS swift test \
+  --package-path Benchmarks/DocumentLocality --disable-sandbox --skip-build
+```
+
+This denial covers the test process/children, not existing OS services, and cannot
+prove zero attempted requests. The native model is not called. CI is configured
+to run these consumer-side tests without model assets or capture privileges;
+hosted CI has not been observed. No SwiftData network or backup behavior is
+certified merely because these tests pass. Tests use macOS real stores; no physical
+iPhone lifecycle or file-picker/privacy UI check was performed for this task.
+
+## Remaining M11 evidence
+
+M6-08 remains unchecked. Before a complete privacy claim, agree the supported
+host/configuration and exercise native document inputs and derived data across
+storage, events/logging, model/service boundaries, cleanup and explicit export UI.
+Use a synthetic per-run canary and approved local destinations; never import a
+real document just to make a test representative. Test denies/cancels as well as
+approved export, reopen, account changes and temporary-file cleanup.
+
+[M6-07](../OfflineNetwork/README.md) still lacks complete responsible/delegated
+OS-service attribution and adapter/platform coverage. Absence of a canary in
+packet bytes does not prove no leakage: encryption, compression or transformation
+can hide it. A sandboxed successful run, source inspection or a quiet app-process
+capture is not universal egress proof. Record those limitations and resolve the
+independent review's privacy scope before checking off M11. M6-06, M6-07 and
+M6-08 remain distinct gates, not interchangeable test results.
+
+Pre-PR verification on 2026-12-09: warning-free SDK build; 909 SDK functions
+normally and with socket networking denied; six consumer checks normally and
+with networking denied; 141 Python checks; strict formatting, layering, workflow
+lint, source hashes, local links and whitespace checks pass. The six locality
+functions also passed Thread Sanitizer during implementation. Core coverage is
+99.80%, Runtime 98.46%, combined 98.79% (3,935/3,983 lines), above the 80% gate.
+Compared with the preceding 98.85% combined result, this is 0.06 percentage points
+lower; Runtime is 0.07 points lower and Core unchanged, with SDK sources unchanged.
+These figures come from the root suite, not a combined coverage run including
+this standalone package. Hosted CI has not yet been observed for this PR.
