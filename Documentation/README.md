@@ -20,7 +20,9 @@ and the custom-tool tests, so example code is compiled alongside the catalogs.
 
 The [independent developer validation procedure](../docs/developer-validation.md)
 defines timing, code counting, evidence and a session report for both guides.
-No independent session has been recorded yet.
+No independent session has been recorded yet. The optional
+[local onboarding timer](../docs/onboarding-timing.md) records participant-reported
+setup windows without SDK telemetry; it does not replace independent evidence.
 
 ## Migrate an existing Foundation Models feature
 
