@@ -19,6 +19,12 @@ build time once the session starts.
 
 ## First-agent task (metric M1)
 
+The optional [local onboarding timer](onboarding-timing.md) records the M12
+clone/package-add window and incomplete attempts without telemetry. Prepare it
+before the session, disclose that bootstrap, and retain this form for evidence
+the timer does not collect. Its participant-reported eligibility does not close
+independent guide validation or certify the under-30-minute target.
+
 Ask: “Using the guide, set up and run a local calculator agent. Show the tool's
 computed result and explain where the model provider is configured.”
 
