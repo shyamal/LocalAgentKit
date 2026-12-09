@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-09",
+  "sourceArtifactHashes": {
+    "docs/eval-results/2026-11-21-planner-macos/model-driven-assessment.json": "88e113330342c70ef38ebe6e51fbab6a359b8b2a55f24dcb02c5a659c06ca2e5",
+    "docs/eval-results/2026-11-21-planner-macos/model-driven-smoke.json": "1b38d713de164c332a1203c5c174c5a73477edc9880e3477d98a94e64108a8f7",
+    "docs/eval-results/2026-11-21-planner-macos/model-driven.json": "28e159db4800dcecf3405aac11ba6dbfc7aaa46a29b122980754288e67781717",
+    "docs/eval-results/2026-11-21-planner-macos/single-tool.json": "f180eeeab03aa449dd8aa1a264d124acfde0150efbd204d0b836daeb2040d7a1",
+    "docs/eval-results/2026-11-21-planner-macos/state-machine-assessment.json": "651795df33f6da681d9e4a0a82ec1ef4ed091c328176d4a02a695352441fc918",
+    "docs/eval-results/2026-11-21-planner-macos/state-machine.json": "313b5c4c8ce77aa4c1542f929e8e2d696b65fbea460317bee55c1d7bdf29e5b8",
+    "docs/eval-results/2026-11-21-planner-ios/finished.json": "b87dd95d303e7ebdfb8a0f71996da71dad5cbf99c552e0a9a62d55da550ca99e",
+    "docs/eval-results/2026-11-21-planner-ios/model-driven-assessment.json": "7c28a3c1fecbd6a18b5f6fd282c467ff5920bba287d66d65815f3df10040d915",
+    "docs/eval-results/2026-11-21-planner-ios/model-driven.json": "54af7980dab275b362dbbca515dea78ddb364c407b05993fae49622208dc172e",
+    "docs/eval-results/2026-11-21-planner-ios/single-tool.json": "3b32f5a400a148e2b82403847f532515420861726ef7e8803a68dd502b6d6a00",
+    "docs/eval-results/2026-11-21-planner-ios/started.json": "7d03a7a3eac7347f681ff016c2c2eefe4d7574e04924694c14814fd02519118a",
+    "docs/eval-results/2026-11-21-planner-ios/state-machine-assessment.json": "5724470dfc3a5f962c24a2a54074ffd9d41c8a9a45d2a1c9c3902c3cc96c8263",
+    "docs/eval-results/2026-11-21-planner-ios/state-machine.json": "968d5920f1cc84126e301690926dbdff9ae504cd023b3bf71c5407e80cbfb563",
+    "docs/eval-results/2026-10-12-single-tool-macos.json": "84c6e32a74ad626ca142911b60761e7f955512226e6a403d031d441e3f98ed26",
+    "docs/eval-results/2026-10-20-refusal-macos.json": "e042e5854b2e367c131a36cae06ae36dfe470ca46346b099bdea4002323f1268",
+    "docs/eval-results/2026-10-24-context-macos.json": "ffaa099113afd3f1d52c783ba48f7100f896c390407e9b7834113b487e2fe187"
+  },
+  "planningReportsChecked": 6,
+  "localLinksChecked": 54,
+  "nativeRunPerformed": false,
+  "causalOSDeltaEstablished": false
+}

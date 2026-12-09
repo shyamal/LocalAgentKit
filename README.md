@@ -175,6 +175,7 @@ see [SECURITY.md](SECURITY.md).
 - [Product requirements](LocalAgentKit-PRD-v0.2.md)
 - [Architecture and decisions](PLANNING.md)
 - [Tasks and validation gates](TASKS.md)
+- [Unreleased behavior notes and harness results](RELEASE_NOTES.md)
 - [Evaluation harness](docs/evaluation-harness.md)
 - [Embedding-quality measurements](Benchmarks/EmbeddingQuality) and [provider policy](docs/decisions/0009-embedding-quality-and-provider-policy.md) — M3-04 benchmark complete; opt-in integration tracked separately.
 

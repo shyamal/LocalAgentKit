@@ -1,5 +1,9 @@
 # Evaluation harness
 
+[Unreleased behavior notes](../RELEASE_NOTES.md) summarize retained native results
+and distinguish host/OS observations from qualified drift. Use the
+[release-note evidence template](release-notes-template.md) for subsequent updates.
+
 `LocalAgentKitEval` is a development executable, independent of the demo app.
 M1-EV-01 adds argument parsing and bounded single-call probes; M1-EV-03 adds
 fixture-backed runs of the SDK default planner. The suite
