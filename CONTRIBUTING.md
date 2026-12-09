@@ -104,3 +104,10 @@ supported paths. Its OS 27 tests skip locally; use the documented simulator help
 for those tests. Running the CI preflight on such a machine deliberately fails the
 host check. Hosted workflow execution remains separate validation after changes
 are pushed; local tests do not prove the hosted image or job succeeded.
+
+## Community contribution observations
+
+For new tools or model providers, the [M13 tracking policy](docs/community-contribution-tracking.md)
+explains capability identity, merge evidence and maintainer review. Credit stays
+in public PR history; the ledger is a reviewed repository subset, not a ranking
+of contributors. Do not add sample adoption rows or infer affiliation from labels.
