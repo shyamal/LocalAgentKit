@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "retainedDate": "2026-12-09",
+  "runID": "2E65EC09-7585-452E-A3D0-5D51E43C08C4",
+  "baseRevision": "5574fcd14bfeab7e09fff76dc4f88a3958082ea7",
+  "M10Verified": false,
+  "SDKCausalityEstablished": false,
+  "rawPacketTracesPublished": false,
+  "privateRawReportLocation": "/tmp/lak-offline-isolated-host-run-1",
+  "privateArtifactSHA256": {
+    "before6.stdout": "e7edf83de433b6f7f31e02f8e6490b6049ec39d730f8adea3fecd11db2a97842",
+    "summary.json": "18f805f1ee49d8aea81caf265bf7e43af434bad670725bd1bfdb1d62be3598b9",
+    "workload.stdout": "9f24f1b981a8a64724ee340781f43fb892fca43372f3edfdc7a43cd7a5f8cca3",
+    "before4.stdout": "44ad877d6f51f4359b81a889379d0c0cdaa960231252ce7c25acd28c59daf833",
+    "before4.stderr": "52c8b15a55cdec025878ac76ec78d7149a43f9bfd8c372fcc4c5bca9ee9ed1ea",
+    "workload.stderr": "19406982dbc83dc006c923b4cc1cfd104158a73fb7fb98e58032885f114ea284",
+    "before6.stderr": "af2a1de84f253c41f48b6f6d66534606fd97f2056c9b72178af411cf19d0304d",
+    "after6.stdout": "481a0cda71f583171b172aaef41fde2b58b35d9c12df22c9009730eb08c8d17f",
+    "events.jsonl": "b76de5d2cb769ee62345c5ef35cdd09c0ccd9c0975becb735f59ac2a20008c48",
+    "after4.stdout": "102463075ab460ee119673f4f8d9d25a75026e00d6f4c19d00da8135148de68a",
+    "after4.stderr": "e9257944bb3e34a027097af04ccf52d722855c3748153b9c241ac92aeff8c510",
+    "run.json": "99f4b071e6488b9e2a8e48eb8386b2e5714a83e7dec4fa6dae187a381b95af4d",
+    "after6.stderr": "bf68d9494b8eec6d759ba05a93bfb339d79c94eb78d630a749754fbf9d5cd8d8",
+    "native.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "publicArtifactSHA256": {
+    "native-events.jsonl": "b76de5d2cb769ee62345c5ef35cdd09c0ccd9c0975becb735f59ac2a20008c48",
+    "attribution.json": "a46e731afae745039721f935ac89d993a82bc312d33b8b1a47b0d84b698c1eb9",
+    "recorded-summary.json": "18f805f1ee49d8aea81caf265bf7e43af434bad670725bd1bfdb1d62be3598b9"
+  },
+  "sourceHashesAtRetention": {
+    "Benchmarks/OfflineNetwork/Package.swift": "e73e5df465b96a4484d0416365f2f05ccb0d97416a1d7983ef6cc1bc628cc463",
+    "Benchmarks/OfflineNetwork/Sources/OfflineProbe/main.swift": "da588a8484fa9936eb845bbbcd2e84aa47cb3b1de04a8b381c42805cba82df79",
+    "Benchmarks/OfflineNetwork/run.py": "473f9b114da9a03794326f09c8583168a9589ce4db2c973e476f1610e6a789b5",
+    "Benchmarks/OfflineNetwork/analyze.py": "2db99db4b924f14a88b8d2c2505a4f4da1e960a44fa4c7e537b198ba06eb4239",
+    "Benchmarks/OfflineNetwork/attribution.py": "31743d5957bea677f214e27511cf052c61365fa46bf4a68dfd57608d6beeb282"
+  },
+  "provenanceLimits": "Executable matched the prepared Release binary. Source hashes are retention-time records, not capture-time attestation. Private raw files are needed for independent trace replay; public summaries intentionally omit endpoints and process labels."
+}

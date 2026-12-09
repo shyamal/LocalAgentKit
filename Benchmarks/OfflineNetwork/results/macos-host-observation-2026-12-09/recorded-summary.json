@@ -1,0 +1,27 @@
+{
+  "runID": "2E65EC09-7585-452E-A3D0-5D51E43C08C4",
+  "captureScope": "macos-isolated-host-outbound-all-interfaces",
+  "observation": "isolated-host-outbound-packets-observed",
+  "outboundPacketCounts": {
+    "before4": 2,
+    "before6": 6,
+    "workload": 92,
+    "after4": 4,
+    "after6": 2
+  },
+  "metadataFilteredPacketCounts": {
+    "before4": 2,
+    "before6": 6,
+    "workload": 95,
+    "after4": 3,
+    "after6": 3
+  },
+  "inconclusiveReasons": [],
+  "M10Verified": false,
+  "limits": [
+    "All-process outbound capture includes OS services but also unrelated traffic; isolation is caller-declared, and observed packets are not automatically SDK-attributed.",
+    "Counts are packets, not HTTP requests. No-traffic observation is limited to this workload and window.",
+    "No iPhone/RVI, speech, vision, file-provider, custom-provider or whole-system verification.",
+    "Full M6-07 remains open even if the scoped app-process observation succeeds."
+  ]
+}

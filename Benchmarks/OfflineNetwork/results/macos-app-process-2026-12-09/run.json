@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "runID": "BB1BEB8C-15C7-414A-A22F-C3D138FDA50C",
+  "status": "completed",
+  "scope": "macos-pid-effective-pid-outbound-all-interfaces",
+  "graceSeconds": 5,
+  "phases": [
+    "before4",
+    "before6",
+    "workload",
+    "after4",
+    "after6"
+  ],
+  "captures": {
+    "before4": {
+      "command": [
+        "sudo",
+        "-n",
+        "/usr/sbin/tcpdump",
+        "-i",
+        "pktap,all",
+        "-n",
+        "-l",
+        "-q",
+        "-tt",
+        "--immediate-mode",
+        "-k",
+        "NPDI",
+        "-s",
+        "256",
+        "-Q",
+        "(pid=23062 or epid=23062) and dir=out"
+      ],
+      "readyWallSeconds": 1796807755.713977,
+      "stopWallSeconds": 1796807755.96783,
+      "exitCode": 0,
+      "stdoutSHA256": "54e330e1aca9f29aaf09d0498f8a7fb54313dc7c8549d325a575b3ecb25d375f",
+      "stderrSHA256": "65799c78749441f2a6508e5c77278ede7e299cad74bfbc26fd2be2c6f514edcf"
+    },
+    "before6": {
+      "command": [
+        "sudo",
+        "-n",
+        "/usr/sbin/tcpdump",
+        "-i",
+        "pktap,all",
+        "-n",
+        "-l",
+        "-q",
+        "-tt",
+        "--immediate-mode",
+        "-k",
+        "NPDI",
+        "-s",
+        "256",
+        "-Q",
+        "(pid=23062 or epid=23062) and dir=out"
+      ],
+      "readyWallSeconds": 1796807756.023859,
+      "stopWallSeconds": 1796807756.2746098,
+      "exitCode": 0,
+      "stdoutSHA256": "db0df4f9010bbfc9e8dbc8b77a4c4c77e8888bf0fd142d3c1c498abd9cb7ef28",
+      "stderrSHA256": "257a33c6c0bdd96252d8f53c5b4099e87d375967b502a9a4816a863da6304f70"
+    },
+    "workload": {
+      "command": [
+        "sudo",
+        "-n",
+        "/usr/sbin/tcpdump",
+        "-i",
+        "pktap,all",
+        "-n",
+        "-l",
+        "-q",
+        "-tt",
+        "--immediate-mode",
+        "-k",
+        "NPDI",
+        "-s",
+        "256",
+        "-Q",
+        "(pid=23062 or epid=23062) and dir=out"
+      ],
+      "readyWallSeconds": 1796807756.325186,
+      "stopWallSeconds": 1796807762.371546,
+      "exitCode": 0,
+      "stdoutSHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "stderrSHA256": "d20d13d29b8a6e5958c060cdee3b189d1f0f985ee8a160623418053514360133"
+    },
+    "after4": {
+      "command": [
+        "sudo",
+        "-n",
+        "/usr/sbin/tcpdump",
+        "-i",
+        "pktap,all",
+        "-n",
+        "-l",
+        "-q",
+        "-tt",
+        "--immediate-mode",
+        "-k",
+        "NPDI",
+        "-s",
+        "256",
+        "-Q",
+        "(pid=23062 or epid=23062) and dir=out"
+      ],
+      "readyWallSeconds": 1796807762.422281,
+      "stopWallSeconds": 1796807762.677578,
+      "exitCode": 0,
+      "stdoutSHA256": "ff7a0441089bea93da0575cab3bd519b43f21135627282bf5e0e2390103c5e2c",
+      "stderrSHA256": "2e6589e37dcc77cf6ce0ab5a8b069ade5106a8c94ae38f9707b62a084452040c"
+    },
+    "after6": {
+      "command": [
+        "sudo",
+        "-n",
+        "/usr/sbin/tcpdump",
+        "-i",
+        "pktap,all",
+        "-n",
+        "-l",
+        "-q",
+        "-tt",
+        "--immediate-mode",
+        "-k",
+        "NPDI",
+        "-s",
+        "256",
+        "-Q",
+        "(pid=23062 or epid=23062) and dir=out"
+      ],
+      "readyWallSeconds": 1796807762.7249448,
+      "stopWallSeconds": 1796807762.980176,
+      "exitCode": 0,
+      "stdoutSHA256": "eccb6e0bb31c289e1583f613f6c2d51fee2b40d8a91f6ed1f5e47ea0bea73372",
+      "stderrSHA256": "570fe32be12cfa66b1da5ace4d6579b01918c393cf82f06840fdba42b3581dc9"
+    }
+  },
+  "probeSHA256": "0e271995381672be5cdfa30b989a927692686092f905ac8b2cf4f1e4849ec548",
+  "pid": 23062
+}

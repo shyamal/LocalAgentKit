@@ -1,0 +1,7 @@
+tcpdump: data link type PKTAP
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on pktap,all, link-type PKTAP (Apple DLT_PKTAP), snapshot length 256 bytes
+1 packet captured
+4 packets received by filter
+0 packets dropped by kernel
+3 drops by metadata filter

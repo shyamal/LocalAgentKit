@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "command": [
+    "sudo",
+    "-n",
+    "true"
+  ],
+  "exitCode": 1,
+  "stderr": "sudo: a password is required",
+  "meaning": "Authorization-only check; no tcpdump or SDK workload started",
+  "capturePerformed": false,
+  "M10Verified": false
+}
