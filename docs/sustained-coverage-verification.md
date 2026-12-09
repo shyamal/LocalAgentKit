@@ -67,3 +67,15 @@ Native model quality, iPhone UI, battery, network capture, filesystem causality,
 and independent security review need their own evidence. No native/device test or
 Thread Sanitizer run is claimed for this tooling-only change. M6-06, M6-07 and
 M6-08 remain open; this gate does not establish release readiness, M10 or M11.
+
+## Integration check after main merge — 2026-12-09
+
+Merged main `0828c8d` into the PR branch, retaining M6-08's in-progress task entry
+and document-locality CI job alongside M6-09. The six standalone locality tests,
+150 Python tests, workflow lint, shell syntax, locality Swift format, layering and
+whitespace checks pass. The instrumented root suite again passes all 909 functions.
+Coverage in this run is Core 993/995 (99.80%), Runtime 2,940/2,988 (98.39%),
+combined 3,933/3,983 (98.74%). This is 0.08 percentage points below the preceding
+PR run, in Runtime; no SDK source changed and the variation remains unattributed.
+Both independent floors pass. Prior measurements above are retained as run-specific
+evidence; this integration check does not extend the native/privacy claims.
