@@ -29,7 +29,8 @@ jobs:
           swift run --package-path Examples/FirstAgent FirstAgent
           swift run --package-path Examples/CustomTool CustomTool
           swift test --package-path Examples/CustomTool
-          xcrun swift-format lint --configuration .swift-format --strict --recursive Examples/FirstAgent/Sources Examples/FirstAgent/Package.swift Examples/CustomTool/Sources Examples/CustomTool/Tests Examples/CustomTool/Package.swift
+          swift run --package-path Examples/FoundationModelsMigration FoundationModelsMigration
+          xcrun swift-format lint --configuration .swift-format --strict --recursive Examples/FirstAgent/Sources Examples/FirstAgent/Package.swift Examples/CustomTool/Sources Examples/CustomTool/Tests Examples/CustomTool/Package.swift Examples/FoundationModelsMigration/Sources Examples/FoundationModelsMigration/Package.swift
       - name: Build catalogs with warnings as errors
         run: python3 Scripts/build-docs.py --hosting-base-path "$DOCS_BASE_PATH"
       - name: API documentation checker tests
