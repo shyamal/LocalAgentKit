@@ -176,6 +176,7 @@ see [SECURITY.md](SECURITY.md).
 - [Architecture and decisions](PLANNING.md)
 - [Tasks and validation gates](TASKS.md)
 - [Unreleased behavior notes and harness results](RELEASE_NOTES.md)
+- [Community contribution tracking](docs/community-contribution-tracking.md)
 - [Opt-in local onboarding timer](docs/onboarding-timing.md)
 - [Evaluation harness](docs/evaluation-harness.md)
 - [Embedding-quality measurements](Benchmarks/EmbeddingQuality) and [provider policy](docs/decisions/0009-embedding-quality-and-provider-policy.md) — M3-04 benchmark complete; opt-in integration tracked separately.
