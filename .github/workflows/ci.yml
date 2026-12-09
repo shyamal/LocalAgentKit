@@ -98,10 +98,24 @@ jobs:
         run: xcrun swift-format lint --configuration .swift-format --recursive --strict Sources Tests Package.swift
 
       - name: Test + coverage gate (Core + Runtime, 80%)
+        id: coverage
+        env:
+          COVERAGE_THRESHOLD: "80"
+          COVERAGE_REPORT_PATH: ${{ runner.temp }}/core-runtime-coverage-${{ github.run_id }}-${{ github.run_attempt }}.json
         # Runs the full suite (must pass with no device and no network) and
         # then enforces metric M4 on LocalAgentKitCore/LocalAgentKitRuntime
-        # only, combining coverage across the toolchain's test bundles.
+        # independently, unioning source lines across test bundles. Empty
+        # or malformed evidence fails closed.
         run: ./Scripts/check-coverage.sh
+
+      - name: Preserve aggregate coverage result
+        if: ${{ always() && steps.coverage.outputs.report_path != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: core-runtime-coverage
+          path: ${{ steps.coverage.outputs.report_path }}
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Default suite without socket networking or model assets
         run: bash Scripts/check-offline-tests.sh
