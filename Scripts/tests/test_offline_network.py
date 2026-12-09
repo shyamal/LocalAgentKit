@@ -218,3 +218,85 @@ class PrimaryAttributionTests(unittest.TestCase):
         encoded = json.dumps(counts)
         self.assertNotIn("Synthetic", encoded)
         self.assertNotIn("192.0.2", encoded)
+
+    def test_effective_pid_is_not_mistaken_for_primary_pid(self):
+        module = self.load_attribution()
+        text = "\n".join([
+            "100.1 (en0, proc Synthetic:42, eproc Delegate:99, out) IP fixture",
+            "100.2 (en0, proc :0, eproc Delegate:99, out) IP fixture",
+            "100.3 (en0, proc Probe:99, eproc Other:42, out) IP fixture",
+        ])
+        self.assertEqual(module.primary_pid_counts(text, 99), {
+            "probePrimaryPIDPackets": 1, "otherPrimaryPIDPackets": 1,
+            "unparsedOrUnknownPrimaryPIDLines": 1})
+
+class PairedCaptureTests(unittest.TestCase):
+    def setUp(self):
+        import sys
+        path = str(ROOT / "Benchmarks/OfflineNetwork")
+        sys.path.insert(0, path)
+        self.addCleanup(lambda: sys.path.remove(path))
+        spec = importlib.util.spec_from_file_location("offline_paired_capture", Path(path)/"paired.py")
+        self.module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.module)
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.folder = Path(self.temp.name)
+        run_id = str(uuid.uuid4()).upper()
+        self.runs, self.reports = {}, {}
+        for name, scope in [("app", CHECK.APP_SCOPE), ("host", CHECK.HOST_SCOPE)]:
+            (self.folder/name).mkdir()
+            self.runs[name] = {"runID": run_id, "pid": 123, "probeSHA256": "ab"*32, "captures": {p: {"readyWallSeconds": 2 if name == "app" else 1, "stopWallSeconds": 8 if name == "app" else 9} for p in CHECK.PHASES}}
+            self.reports[name] = {"runID": run_id, "captureScope": scope, "inconclusiveReasons": [], "outboundPacketCounts": {p: 0 if p == "workload" else 1 for p in CHECK.PHASES}}
+            (self.folder/name/"events.jsonl").write_text("identical native transcript fixture\n")
+
+    def analyze(self):
+        from unittest.mock import patch
+        for name, run in self.runs.items():
+            (self.folder/name/"run.json").write_text(json.dumps(run))
+        with patch.object(self.module, "inspect", side_effect=lambda path: self.reports[path.name]):
+            return self.module.analyze_pair(self.folder)
+
+    def test_same_run_classification_never_claims_full_m10(self):
+        for app, host, expected in [(0, 0, "no-outbound-packets-in-observed-windows"), (0, 92, "host-traffic-with-unresolved-delegation"), (1, 92, "app-or-effective-pid-packets-observed")]:
+            self.reports["app"]["outboundPacketCounts"]["workload"] = app
+            self.reports["host"]["outboundPacketCounts"]["workload"] = host
+            result = self.analyze()
+            self.assertTrue(result["sameRunValidated"])
+            self.assertEqual(result["observation"], expected)
+            self.assertFalse(result["M10Verified"])
+
+    def test_separate_runs_pids_binaries_and_transcripts_cannot_be_combined(self):
+        original = copy.deepcopy(self.runs)
+        for key, value in [("runID", str(uuid.uuid4())), ("pid", 999), ("probeSHA256", "cd"*32)]:
+            self.runs = copy.deepcopy(original)
+            self.runs["host"][key] = value
+            self.assertEqual(self.analyze()["observation"], "inconclusive")
+        self.runs = copy.deepcopy(original)
+        (self.folder/"host/events.jsonl").write_text("different native transcript\n")
+        self.assertFalse(self.analyze()["sameRunValidated"])
+
+    def test_host_must_enclose_app_and_counts_must_be_consistent(self):
+        self.runs["host"]["captures"]["workload"]["readyWallSeconds"] = 3
+        self.assertFalse(self.analyze()["sameRunValidated"])
+        self.runs["host"]["captures"]["workload"]["readyWallSeconds"] = 1
+        self.reports["app"]["outboundPacketCounts"]["workload"] = 1
+        self.assertEqual(self.analyze()["observation"], "inconclusive")
+
+    def test_partial_scope_or_capture_failure_is_inconclusive(self):
+        self.reports["host"]["inconclusiveReasons"] = ["missing control"]
+        self.assertEqual(self.analyze()["observation"], "inconclusive")
+        self.reports["host"]["inconclusiveReasons"] = []
+        self.reports["host"]["captureScope"] = CHECK.APP_SCOPE
+        self.assertFalse(self.analyze()["sameRunValidated"])
+
+    def test_missing_isolation_or_root_is_rejected_before_any_subprocess(self):
+        from unittest.mock import patch
+        with patch.object(self.module.subprocess, "run") as commands, patch.object(self.module.subprocess, "Popen") as processes:
+            with self.assertRaisesRegex(ValueError, "acknowledge"):
+                self.module.run_pair("unused", "unused")
+            with patch.object(self.module.os, "geteuid", return_value=0):
+                with self.assertRaisesRegex(ValueError, "root"):
+                    self.module.run_pair("unused", "unused", True)
+            commands.assert_not_called()
+            processes.assert_not_called()

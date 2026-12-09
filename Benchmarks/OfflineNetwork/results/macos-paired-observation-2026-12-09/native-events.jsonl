@@ -1,0 +1,12 @@
+{"schemaVersion":1,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","pid":28291,"wallSeconds":1796814067.230568,"uptimeSeconds":71680.44839516668,"kind":"ready"}
+{"pid":28291,"kind":"phaseStarted","schemaVersion":1,"uptimeSeconds":71680.49735366667,"wallSeconds":1796814067.279526,"phase":"before4","runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8"}
+{"kind":"phaseEnded","phase":"before4","schemaVersion":1,"status":"completed","runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","pid":28291,"uptimeSeconds":71680.497541125,"wallSeconds":1796814067.279716}
+{"kind":"phaseStarted","phase":"before6","schemaVersion":1,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","pid":28291,"uptimeSeconds":71680.83651929167,"wallSeconds":1796814067.618692}
+{"kind":"phaseEnded","phase":"before6","schemaVersion":1,"status":"completed","runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","pid":28291,"uptimeSeconds":71680.83661975,"wallSeconds":1796814067.618794}
+{"kind":"phaseStarted","phase":"workload","schemaVersion":1,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","pid":28291,"uptimeSeconds":71681.16913533334,"wallSeconds":1796814067.951307}
+{"phase":"workload","schemaVersion":1,"uptimeSeconds":71682.21914191668,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","wallSeconds":1796814069.0013099,"status":"completed","pid":28291,"kind":"phaseEnded","turns":2}
+{"schemaVersion":1,"uptimeSeconds":71687.29705325,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","kind":"phaseStarted","wallSeconds":1796814074.079208,"pid":28291,"phase":"after4"}
+{"phase":"after4","schemaVersion":1,"uptimeSeconds":71687.29715816666,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","wallSeconds":1796814074.079315,"status":"completed","pid":28291,"kind":"phaseEnded"}
+{"schemaVersion":1,"uptimeSeconds":71687.62826170833,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","kind":"phaseStarted","wallSeconds":1796814074.4104161,"pid":28291,"phase":"after6"}
+{"phase":"after6","schemaVersion":1,"uptimeSeconds":71687.62838070834,"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","wallSeconds":1796814074.410536,"status":"completed","pid":28291,"kind":"phaseEnded"}
+{"runID":"01646DEB-41C6-41BB-9ECF-62C016C47FE8","schemaVersion":1,"kind":"finished","wallSeconds":1796814074.7131782,"uptimeSeconds":71687.93102620833,"pid":28291}

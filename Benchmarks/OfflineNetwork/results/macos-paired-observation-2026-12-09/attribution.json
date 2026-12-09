@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "runID": "01646DEB-41C6-41BB-9ECF-62C016C47FE8",
+  "hostWorkloadPackets": 25,
+  "hostPrimaryPIDCounts": {
+    "probePrimaryPIDPackets": 0,
+    "otherPrimaryPIDPackets": 23,
+    "unparsedOrUnknownPrimaryPIDLines": 2
+  },
+  "SDKCausalityEstablished": false,
+  "M10Verified": false,
+  "limits": [
+    "Primary PID metadata is not responsible/effective-process or SDK-causality proof.",
+    "Unknown primary PID lines remain unresolved; no background subtraction.",
+    "Raw packet traces and process labels are kept private."
+  ]
+}
