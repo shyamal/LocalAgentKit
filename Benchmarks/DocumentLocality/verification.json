@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "baseRevision": "a395c69d7532895df3631db2579c9c01968133f2",
+  "scope": "consumer-side synthetic document-dataflow checks; not full M11 proof",
+  "M11Verified": false,
+  "M6_07Status": "open",
+  "testFunctions": 6,
+  "normalTests": "passed",
+  "socketDeniedTests": "passed",
+  "threadSanitizerTests": "passed",
+  "model": "local recording actor, no native model invocation",
+  "stores": [
+    "real FileVectorStore",
+    "real SwiftDataConversationStore",
+    "real NoteStore"
+  ],
+  "permissionDecision": "programmatic test gates, not human UI",
+  "networkTrafficCapture": false,
+  "wholeFilesystemTracing": false,
+  "physicalDeviceAcceptance": false,
+  "sourceSHA256": {
+    "Benchmarks/DocumentLocality/Package.swift": "1029f6e71a1899148b362e8ba8958240929e6390bcc97bfab96743d01bec62c3",
+    "Benchmarks/DocumentLocality/Tests/DocumentLocalityTests/LocalityTests.swift": "83fb786207932899089d7ae91b643912563cac5fd5164fab3122361cbef9c8ba"
+  },
+  "sdkSwiftTreeSHA256": "a55cd418d07bf891b964d23304c94bb754e607f090e21994a4bd303d9fb8c85b",
+  "sdkTreeHashMethod": "sorted repository-relative Swift path + NUL + file bytes + NUL",
+  "limits": [
+    "Only fixture-directory inventory is observed; external writes or OS-service egress are not traced.",
+    "Source deletion and RAM reset leave explicitly persisted derived copies until separately deleted.",
+    "Explicit audit argument export is an API option, not end-user consent attestation.",
+    "File URLs and CloudKit-disabled store configuration do not establish volume/backup locality."
+  ]
+}
