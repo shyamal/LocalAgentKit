@@ -8,7 +8,7 @@ import re
 from analyze import HOST_SCOPE, inspect
 
 # Process labels can contain spaces and parentheses, including truncated parentheses.
-OWNER = re.compile(r"^\d+\.\d+\s+\([^,\n]+, proc (.+):(-?\d+), out\)\s+")
+OWNER = re.compile(r"^\d+\.\d+\s+\([^,\n]+, proc (.*?):(-?\d+)(?=, (?:eproc |out\)))")
 
 
 def primary_pid_counts(text, probe_pid):

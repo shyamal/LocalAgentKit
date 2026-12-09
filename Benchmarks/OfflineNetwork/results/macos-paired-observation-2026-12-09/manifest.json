@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "retainedDate": "2026-12-09",
+  "runID": "01646DEB-41C6-41BB-9ECF-62C016C47FE8",
+  "baseRevision": "fd4ba1498d23f511f0774a6346b6f2255517ff1a",
+  "probeSHA256": "0e271995381672be5cdfa30b989a927692686092f905ac8b2cf4f1e4849ec548",
+  "M10Verified": false,
+  "rawPacketTracesPublished": false,
+  "privateRawReportLocation": "/tmp/lak-offline-paired-user-run-1",
+  "privateArtifactSHA256": {
+    "app/run.json": "152b17fff9844e1a68f7fd861be6229a076f9412e407e4359c5d78492a35bbd3",
+    "app/events.jsonl": "026412783bdcdb1976351ae98296cc370c5ba6dea11ac2fca80098b8a820a001",
+    "app/before4.stdout": "c3c4e0b76e85078ff8b3c88eb660ec8a5df336a576917a177c79f10e4212772d",
+    "app/before4.stderr": "13defa93edd12b5423e9692e804e397c93a911ddf75750f9af134ff9ae4e5ef9",
+    "app/before6.stdout": "ce5860fe6f4c731670aee416f5ef72d4df00f41781f13ee1e73df45957447758",
+    "app/before6.stderr": "959ed95ec247bbfbfb5688d845743973f85182bab604e9dc57d437af5b6da81a",
+    "app/workload.stdout": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "app/workload.stderr": "f7575f41b69c6874a1fc9912da89fc7721203509627428c167ed7961c4d3bb03",
+    "app/after4.stdout": "587daf4328a100de8d2d89093e7e6a21074aee48d1dff443e116c85c41cf70d2",
+    "app/after4.stderr": "0750dc8b6752a5878a7bac8bd0e967c7f82df50887b71f11669c0df0b012f5ea",
+    "app/after6.stdout": "b56cf3a00f64a4b5e595f546c96f29e87a22d630a4223f36fb44cea9bd5a0a58",
+    "app/after6.stderr": "c389c5dbebaaa593ccf869552b2fd63f889dd4f409cf9e5b08aa3f2bfe2eaecd",
+    "host/run.json": "5178fd2e209921885be5f1947fdf231994ffed932214cffcc831a34c734fecb0",
+    "host/events.jsonl": "026412783bdcdb1976351ae98296cc370c5ba6dea11ac2fca80098b8a820a001",
+    "host/before4.stdout": "8b3ae9b82810b6861a263955a80f85c8a3a481662d5b93655733a787a031c07f",
+    "host/before4.stderr": "2d90a3e60015af7f1d3c05bd73b2c839a882115096fd0661880b2ea221b838a6",
+    "host/before6.stdout": "5f19e43057c898d87df4f9778a76d7b5a13525c939bd807fcc63e0e47266c7b6",
+    "host/before6.stderr": "7fd4f50aded74c03e22fa94d4bedaf27465e77b7fd299a5b025c24d74bfe5a0d",
+    "host/workload.stdout": "87f29f9b0c6aedf8b6ddd5edf35ae92c0be1520b30fdd2e103c7aa87cef94250",
+    "host/workload.stderr": "3564bf307b2463b2e953be0c95f3f739a3eff3ce96ede38c44d6020665665643",
+    "host/after4.stdout": "72d46d8a979af8f221facea57a64a3b4b26867ea9fbfc90dfc9a871ddae42a11",
+    "host/after4.stderr": "c04a79ae90eed907a0e35f2675647817da26b3b1852f3b60df6ff53484c0a20a",
+    "host/after6.stdout": "6280091456c713f939de85d8dca21c6ff22e942c632a9111e8cca5b50ea9f060",
+    "host/after6.stderr": "74a2a5b121ab83ab019874af9e16f8263aa69441356a03f9e9794f795a0ed874",
+    "summary.json": "a9b44c7e3e58301fba1dced4e3a428d644137e3e0a3b86d89efe95864f097df7",
+    "native.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "publicArtifactSHA256": {
+    "summary.json": "a9b44c7e3e58301fba1dced4e3a428d644137e3e0a3b86d89efe95864f097df7",
+    "native-events.jsonl": "026412783bdcdb1976351ae98296cc370c5ba6dea11ac2fca80098b8a820a001",
+    "stream-statistics.json": "d4dcbf0d971f8c5b03f488f778c6880c02ae74c39ed5ed4b1ba65dc09534c4c9",
+    "attribution.json": "e2dee8d84e8b466ed13bc8f17641cf712d9f01456fdfe5889ef8abfe0186894f"
+  },
+  "sourceHashesAtRetention": {
+    "Benchmarks/OfflineNetwork/paired.py": "639f53addb0ccec3ae7c903fb322b6ae688fb459e49b71b45bb0cf6786bf9fc2",
+    "Benchmarks/OfflineNetwork/run.py": "473f9b114da9a03794326f09c8583168a9589ce4db2c973e476f1610e6a789b5",
+    "Benchmarks/OfflineNetwork/analyze.py": "2db99db4b924f14a88b8d2c2505a4f4da1e960a44fa4c7e537b198ba06eb4239",
+    "Benchmarks/OfflineNetwork/attribution.py": "93076574ecc963fcbc2bf7b82906deda871ce61bcbe8a303f991f6cc4ac1f534",
+    "Benchmarks/OfflineNetwork/Sources/OfflineProbe/main.swift": "da588a8484fa9936eb845bbbcd2e84aa47cb3b1de04a8b381c42805cba82df79"
+  },
+  "provenanceLimits": "Source hashes are retention-time records, not capture-time attestation. Public summaries omit raw packet metadata and cannot independently replay the pair without private raw artifacts."
+}

@@ -1,0 +1,102 @@
+{
+  "app": {
+    "captureScope": "macos-pid-effective-pid-outbound-all-interfaces",
+    "outboundPacketCounts": {
+      "before4": 1,
+      "before6": 1,
+      "workload": 0,
+      "after4": 1,
+      "after6": 1
+    },
+    "metadataFilteredPacketCounts": {
+      "before4": 8,
+      "before6": 12,
+      "workload": 56,
+      "after4": 20,
+      "after6": 10
+    },
+    "inconclusiveReasons": [],
+    "packetDropStatistics": {
+      "before4": {
+        "captured": 1,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 8
+      },
+      "before6": {
+        "captured": 1,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 12
+      },
+      "workload": {
+        "captured": 0,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 56
+      },
+      "after4": {
+        "captured": 1,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 20
+      },
+      "after6": {
+        "captured": 1,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 10
+      }
+    }
+  },
+  "host": {
+    "captureScope": "macos-isolated-host-outbound-all-interfaces",
+    "outboundPacketCounts": {
+      "before4": 5,
+      "before6": 5,
+      "workload": 25,
+      "after4": 7,
+      "after6": 5
+    },
+    "metadataFilteredPacketCounts": {
+      "before4": 5,
+      "before6": 8,
+      "workload": 32,
+      "after4": 14,
+      "after6": 6
+    },
+    "inconclusiveReasons": [],
+    "packetDropStatistics": {
+      "before4": {
+        "captured": 5,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 5
+      },
+      "before6": {
+        "captured": 5,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 8
+      },
+      "workload": {
+        "captured": 25,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 32
+      },
+      "after4": {
+        "captured": 7,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 14
+      },
+      "after6": {
+        "captured": 5,
+        "kernelDrops": 0,
+        "interfaceDrops": null,
+        "metadataFiltered": 6
+      }
+    }
+  }
+}

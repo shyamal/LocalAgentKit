@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "runID": "01646DEB-41C6-41BB-9ECF-62C016C47FE8",
+  "observation": "host-traffic-with-unresolved-delegation",
+  "sameRunValidated": true,
+  "appEffectivePIDWorkloadPackets": 0,
+  "hostWorkloadPackets": 25,
+  "inconclusiveReasons": [],
+  "M10Verified": false,
+  "limits": [
+    "Effective-PID affiliation is packet metadata, not complete SDK causality or executable attestation.",
+    "Host packets without matching app/effective PID can still be delegated work; no baseline subtraction or unrelated-traffic assumption.",
+    "This bounded synthetic workload does not complete platform/adapter coverage or non-loopback path controls."
+  ]
+}

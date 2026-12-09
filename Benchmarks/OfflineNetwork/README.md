@@ -179,3 +179,11 @@ whitespace checks pass. Core coverage is 99.80%, Runtime 98.53%, combined 98.85%
 98.82% combined result, with SDK sources unchanged. Retained app-trace replay and
 public artifact hashes verify. No new capture is implied by these build/test checks,
 and hosted CI has not yet been observed for this branch. M6-07 remains in progress.
+
+## Same-run pairing follow-up
+
+[Paired capture](PairedCapture.md) provides two enclosing, simultaneous capture
+streams around one native workload. It does not combine the earlier separate runs
+or infer away the host packets. Five pair-consistency/privacy tests and the primary/effective-PID regression pass
+with all 141 Python checks. A live pair validates same-run app/effective-PID zero
+versus 25 host packets, with delegation unresolved; M6-07 remains open.
