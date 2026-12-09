@@ -18,6 +18,12 @@ build, coverage, lint, or layering gates — the same reasoning as `Spike/`.
 > misclassified it as `AgentError.contextLimitExceeded`, which is a separate, real, and much
 > rarer failure — see `ErrorMapping.swift`'s `isTokenGenerationFailure`.
 
+## Reference use cases
+
+This shared app implements personal-assistant, PDF research and receipt-expense
+flows (PRD §16). Start with the [three walkthroughs](REFERENCE-USE-CASES.md) for
+setup, exact inputs, source maps, storage boundaries and acceptance evidence.
+
 ## The four turns
 
 | You say | What happens |
@@ -151,7 +157,7 @@ Regression tests cover restored model context and displayed turns, ordered savin
 save failures, corrupt-store preservation and fresh approval for restored checklists.
 See `docs/demo-conversation-resume.md` for native restart verification and limits.
 
-## Ask a user-selected PDF (M3-10, acceptance pending)
+## Ask a user-selected PDF (M3-10)
 
 The main chat now has **Ask a PDF**. Choose a downloaded English PDF with a text
 layer, wait for indexing, then ask a specific question with a known answer. Expand
@@ -193,9 +199,11 @@ This prototype uses the existing NaturalLanguage embedding path, including its
 asset-dependent word-vector fallback. Decision 0009 measured substantial quality
 limitations. M3-11's opt-in MiniLM/Core AI adapter is **not integrated**, M3-07's
 held-out calibration is still pending, and this UI does not claim either is complete.
-M3-10 and the RAG milestone exit stay open until real user-PDF acceptance is verified.
+M3-10 user-PDF and lifecycle acceptance was completed on 2026-11-20, as recorded
+below and in TASKS.md. Broader retrieval calibration and the RAG milestone exit
+remain separate; this UI does not establish them.
 
-The demo test package now has eleven PDF-specific test functions (23 total), covering
+The initial PDF test package covered
 real generated PDF extraction/answer context, bounded search/model-call counts,
 no-evidence behavior, import limits, failures, cancellation, stale completion and
 same-filename chat replacement. They use mock embeddings/models, not an on-device
