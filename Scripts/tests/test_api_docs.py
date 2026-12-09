@@ -82,5 +82,53 @@ class APIDocumentationTests(unittest.TestCase):
         self.assertTrue(self.audit()[1])
 
 
+class APICurationTests(unittest.TestCase):
+    setUp = APIDocumentationTests.setUp
+    symbol = APIDocumentationTests.symbol
+    write = APIDocumentationTests.write
+
+    def curate(self, text):
+        catalog = self.directory / "Documentation"
+        landing = catalog / (self.module + ".docc") / (self.module + ".md")
+        landing.parent.mkdir(parents=True, exist_ok=True)
+        landing.write_text(text)
+        return API.audit_curation(self.directory, catalog, self.source_root, (self.module,))
+
+    def test_top_level_entry_requires_topics_link_not_prose(self):
+        self.write([self.symbol()])
+        counts, problems = self.curate("# Module\n\n``sample()``\n\n## Topics\n")
+        self.assertEqual(counts[self.module], (0, 1))
+        self.assertIn("missing Topics entry for sample()", problems[0])
+        self.assertEqual(self.curate("## Topics\n\n- ``sample()``\n")[1], [])
+
+    def test_nested_imported_and_generated_entries_do_not_require_root_links(self):
+        parent = self.symbol()
+        nested = self.symbol(); nested["pathComponents"] = ["Parent", "member()"]
+        imported = self.symbol(); imported["location"]["uri"] = (self.source_root / "Other/API.swift").as_uri()
+        generated = self.symbol(); del generated["location"]
+        extension = self.symbol(); extension["kind"] = {"identifier": "swift.extension"}
+        self.write([parent, nested, imported, generated, extension])
+        counts, problems = self.curate("## Topics\n- ``sample()``\n")
+        self.assertEqual(counts[self.module], (1, 1))
+        self.assertEqual(problems, [])
+
+    def test_extension_graph_entries_are_included_and_deduplicated(self):
+        self.write([self.symbol()])
+        extra = self.symbol(); extra["pathComponents"] = ["Second"]
+        self.write([self.symbol(), extra], suffix="@Other")
+        counts, problems = self.curate("## Topics\n- ``sample()``\n")
+        self.assertEqual(counts[self.module], (1, 2))
+        self.assertIn("Second", problems[0])
+
+    def test_missing_catalog_graph_identity_and_empty_api_fail_closed(self):
+        counts, problems = API.audit_curation(self.directory, self.directory, self.source_root, (self.module,))
+        self.assertTrue(problems)
+        self.assertTrue(self.curate("## Topics\n")[1])
+        self.write([self.symbol()], identity="Wrong")
+        self.assertTrue(self.curate("## Topics\n- ``sample()``\n")[1])
+        self.write([])
+        self.assertTrue(self.curate("## Topics\n")[1])
+
+
 if __name__ == "__main__":
     unittest.main()

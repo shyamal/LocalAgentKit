@@ -42,3 +42,8 @@ read-only permissions remain unchanged; no score cutoff is calibrated.
 - <doc:DocumentExtraction>
 - ``PDFDocumentLoader``
 - <doc:PDFIngestion>
+
+### Tool catalogs and prompts
+
+- ``ToolRegistry``
+- ``ToolPromptFormatter``

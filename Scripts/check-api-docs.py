@@ -9,6 +9,7 @@ not a substitute for reviewing their accuracy or building DocC with strict links
 """
 import argparse
 import json
+import re
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
@@ -62,6 +63,49 @@ def audit(graph_directory, source_root=ROOT / "Sources", modules=MODULES):
     return counts, problems
 
 
+def audit_curation(graph_directory, catalog_root=ROOT / "Documentation",
+                   source_root=ROOT / "Sources", modules=MODULES):
+    """Require authored top-level API entries in each module's Topics section.
+
+    Members remain navigable through their parent symbols. Strict DocC conversion
+    separately validates that the authored references actually resolve.
+    """
+    counts, problems = {}, []
+    for module in modules:
+        landing = catalog_root / (module + ".docc") / (module + ".md")
+        if not landing.is_file():
+            problems.append("Missing module landing page: " + module)
+            continue
+        text = landing.read_text()
+        topics = text.partition("## Topics")[2]
+        curated = set(re.findall(r"^- ``([^`]+)``\s*$", topics, re.MULTILINE))
+        primary = graph_directory / (module + ".symbols.json")
+        if not primary.is_file():
+            problems.append("Missing public symbol graph: " + primary.name)
+            continue
+        names = set()
+        for path in [primary, *sorted(graph_directory.glob(module + "@*.symbols.json"))]:
+            graph = json.loads(path.read_text())
+            if graph.get("module", {}).get("name") != module:
+                problems.append("Unexpected module identity in " + path.name)
+                continue
+            for symbol in graph["symbols"]:
+                parts = symbol.get("pathComponents", [])
+                uri = urlparse(symbol.get("location", {}).get("uri", ""))
+                if (len(parts) != 1 or uri.scheme != "file"
+                        or symbol.get("accessLevel") not in ("public", "open")
+                        or symbol.get("kind", {}).get("identifier") == "swift.extension"):
+                    continue
+                if Path(unquote(uri.path)).is_relative_to(source_root / module):
+                    names.add(parts[0])
+        counts[module] = len(names & curated), len(names)
+        if not names:
+            problems.append("No source-authored top-level API found for " + module)
+        for name in sorted(names - curated):
+            problems.append(f"{landing}: missing Topics entry for {name}")
+    return counts, problems
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("graph_directory", type=Path)
@@ -69,6 +113,10 @@ if __name__ == "__main__":
     counts, problems = audit(args.graph_directory)
     for module, (documented, total) in counts.items():
         print(f"{module}: {documented}/{total} authored public symbols documented")
+    curated, curation_problems = audit_curation(args.graph_directory)
+    for module, (linked, total) in curated.items():
+        print(f"{module}: {linked}/{total} authored top-level API entries curated")
+    problems += curation_problems
     for problem in problems:
         print(problem)
     raise SystemExit(1 if problems else 0)
