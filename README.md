@@ -117,12 +117,16 @@ broader multimodal support remains roadmap work.
 
 ## Examples
 
+[Reference applications by use case](Examples/README.md) maps the personal, PDF
+research and receipt-expense flows to PRD §16, with walkthroughs and validation limits.
+
 - [FirstAgent](Examples/FirstAgent): calculator agent, scripted by default; supports
   `--device` and opt-in `--trace` diagnostics.
 - [CustomTool](Examples/CustomTool): application-owned temperature converter with
   runtime integration in 76 source lines, tests, and optional `--device` mode.
 - [LocalAgentDemo](Examples/LocalAgentDemo/README.md): iPhone/macOS chat app covering
-  calendar lookup, note retrieval, checklist generation, and approved note saving.
+  calendar lookup, note retrieval, checklist generation, approved note saving,
+  user-selected PDF questions and reviewed receipt expenses.
   Its RAG notes are bundled fixtures, not the user's Apple Notes library.
 - [MultimodalProbe](Examples/MultimodalProbe/README.md): developer-only synthetic
   vision/speech resource measurements with explicit battery-validity checks.
