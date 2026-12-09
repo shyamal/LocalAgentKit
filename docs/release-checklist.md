@@ -45,6 +45,10 @@ is authoritative; all products share one version. No release is created by M6-02
 
 ## Prepare truthful release notes
 
+Start with the [harness evidence template](release-notes-template.md); the
+[unreleased snapshot](../RELEASE_NOTES.md) shows dated results and explicit
+non-comparability. Preserve previous notes instead of overwriting their evidence.
+
 - Separate compatible additions, fixes, deprecations, removals and breaking/default/platform changes.
 - State whether APIs remain pre-1.0 or are in the frozen stable boundary; “experimental” is not a
   minor-release source-compatibility exception for a normal exported stable API.
