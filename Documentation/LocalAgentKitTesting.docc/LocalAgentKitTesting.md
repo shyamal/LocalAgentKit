@@ -32,3 +32,14 @@ verify wiring and behavior under a script; they do not measure model reliability
 ### Tool doubles
 
 - ``MockTool``
+
+### Retrieval and storage doubles
+
+- ``MockEmbeddingProvider``
+- ``MockVectorStore``
+- ``MockMemoryStore``
+- ``MockConversationStore``
+
+### Contact doubles
+
+- ``MockContactStore``

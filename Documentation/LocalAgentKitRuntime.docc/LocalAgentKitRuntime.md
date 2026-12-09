@@ -66,3 +66,29 @@ before every model call; a provider can still report overflow during generation.
 - ``ContextInputs``
 - ``LoopDetector``
 - <doc:SemanticLoopDetection>
+
+### Planner context and decisions
+
+- ``AgentContext``
+- ``PlannerDecision``
+- ``PlanRevision``
+- ``ToolInvocation``
+- ``ToolSource``
+
+### Workflow conditions and recovery
+
+- ``WorkflowStep``
+- ``Guard``
+- ``Comparison``
+- ``ArgumentSource``
+- ``Recovery``
+- ``ArgumentRepairer``
+- ``PermissionDecision``
+
+### Budget results and summaries
+
+- ``BudgetedContext``
+- ``TrimReport``
+- ``ConversationSummarizer``
+- ``ExtractiveSummarizer``
+- ``LoopVerdict``

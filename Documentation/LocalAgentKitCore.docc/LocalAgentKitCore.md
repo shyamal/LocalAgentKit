@@ -46,6 +46,8 @@ Every protocol has a test counterpart in LocalAgentKitTesting.
 
 ### Architecture
 
+- <doc:ReferenceScope>
+
 - <doc:ExecutionAndPermissions>
 - <doc:AppIntentsStatus>
 
@@ -99,3 +101,43 @@ Every protocol has a test counterpart in LocalAgentKitTesting.
 
 - <doc:VersioningAndDeprecation>
 - <doc:APIStability>
+
+### Inputs and results
+
+- ``AgentInput``
+- ``AgentInputLimits``
+- ``AgentResponse``
+- ``AgentPlan``
+- ``PlanStep``
+- ``ContextUtilization``
+- ``GuardrailRefusal``
+- ``TimeoutScope``
+
+### Policies and configuration
+
+- ``NetworkPolicy``
+- ``SecurityPolicy``
+- ``PlannerChoice``
+- ``LoopDetectionConfiguration``
+- ``ConfigurationIssue``
+
+### Tool arguments and values
+
+- ``ToolArguments``
+- ``ToolDescriptor``
+- ``ToolParameter``
+- ``ToolParameterType``
+- ``ToolResult``
+- ``ArgumentViolation``
+- ``JSONValue``
+
+### Document pipeline and stored values
+
+- ``Document``
+- ``DocumentChunk``
+- ``EmbeddedDocument``
+- ``DocumentLoader``
+- ``RetrievalPipeline``
+- ``SearchResult``
+- ``Memory``
+- ``ModelMessage``

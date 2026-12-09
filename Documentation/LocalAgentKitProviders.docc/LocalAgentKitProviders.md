@@ -59,3 +59,8 @@ something a successful compile proves. Guardrail refusals are terminal outcomes.
 - ``SwiftDataConversationStore``
 - <doc:LocalMemory>
 - <doc:MemoryMigrations>
+
+### Additional adapter configuration
+
+- ``CoreAIEmbeddingProvider``
+- ``OptionalArgumentPolicy``

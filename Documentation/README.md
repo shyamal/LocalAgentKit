@@ -34,7 +34,7 @@ python3 Scripts/check-docs.py .build/documentation/LocalAgentKit.doccarchive
 ```
 
 The builder extracts public symbols with `swift package dump-symbol-graph`,
-checks authored API comments, builds each implemented SDK library catalog with
+checks authored API comments and top-level Topics curation, builds each implemented SDK library catalog with
 warnings as errors, and merges
 its archives with `docc merge`. Evaluation/dependency modules and the empty App
 Intents target are excluded. Existing authored API comment warnings are fixed,
@@ -49,6 +49,13 @@ claim visual/browser verification or semantic correctness of API prose.
 
 ## Authored API documentation coverage
 
+M6-10 also requires every source-authored top-level entry to have an explicit
+Topics bullet on its module landing page. Members and nested types remain under
+their parents. The current macOS audit covers 1,174 documented public symbols and
+163 curated top-level entries across six modules. See the
+[reference scope](LocalAgentKitCore.docc/ReferenceScope.md) and
+[verification record](../docs/docc-reference-verification.md) for counts and limits.
+
 `Scripts/check-api-docs.py` runs inside the builder against fresh symbol graphs.
 It requires a nonempty documentation comment for every source-authored public or
 open symbol in Core, Runtime, Providers, Tools, SwiftUI and Testing, including
@@ -56,7 +63,7 @@ public extension members. It fails on absent primary graphs or modules with no
 authored symbols, so missing inputs cannot produce a false pass. Duplicate symbol
 identities across graphs count once.
 
-The 2026-11-02 local audit covers 633 symbols: Core 282, Runtime 183, Providers 21,
+The historical 2026-11-02 local audit covered 633 symbols: Core 282, Runtime 183, Providers 21,
 Tools 67, SwiftUI 33 and Testing 47. Comments describe configuration, error and
 event payloads, permissions, cancellation declarations, retrieval behavior,
 storage limitations and test-double semantics. Source review also corrected the
