@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "baseRevision": "5574fcd14bfeab7e09fff76dc4f88a3958082ea7",
+  "status": "inconclusive: administrator capture authorization unavailable",
+  "sourceSHA256": {
+    "Benchmarks/OfflineNetwork/Package.swift": "e73e5df465b96a4484d0416365f2f05ccb0d97416a1d7983ef6cc1bc628cc463",
+    "Benchmarks/OfflineNetwork/Sources/OfflineProbe/main.swift": "da588a8484fa9936eb845bbbcd2e84aa47cb3b1de04a8b381c42805cba82df79",
+    "Benchmarks/OfflineNetwork/run.py": "e11e6ad73e39ab10f15b683c7833d5b70b5deabd90fa4140ae48c9da48ccdb07",
+    "Benchmarks/OfflineNetwork/analyze.py": "2bcfdea68820e8a3fe692614314fb59798464362c7388064904f11d47377e907",
+    "Scripts/tests/test_offline_network.py": "67858f56b5447821608feb395e22cf9fc04068058b99653d2abfca7f330d7597"
+  },
+  "preparationMeaning": "Native protocol functional check only; no packet capture; not M10 proof",
+  "uncapturedPreparationSHA256": "4534fcfea4920a092d5d2c67ddbbd9647302fbc8d6d0ffd952b1518e3167d80b",
+  "M10Verified": false,
+  "captureAttemptRunID": "84E105BB-8FBB-4659-A5C6-A58FCA4B0ADD",
+  "sourceState": "Initial authorization attempt before malformed-output/line-size hardening; historical source hashes, no packet capture or SDK execution in the attempt"
+}

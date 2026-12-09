@@ -1,0 +1,19 @@
+{
+  "runID": "BB1BEB8C-15C7-414A-A22F-C3D138FDA50C",
+  "observation": "no-app-process-packets-observed",
+  "outboundPacketCounts": {
+    "before4": 1,
+    "before6": 1,
+    "workload": 0,
+    "after4": 1,
+    "after6": 1
+  },
+  "inconclusiveReasons": [],
+  "M10Verified": false,
+  "limits": [
+    "Process/effective-process metadata filter only; OS-service traffic without matching attribution is excluded and delegated coverage is unproven.",
+    "Counts are packets, not HTTP requests. No-traffic observation is limited to this workload and window.",
+    "No iPhone/RVI, speech, vision, file-provider, custom-provider or whole-system verification.",
+    "Full M6-07 remains open even if the scoped app-process observation succeeds."
+  ]
+}

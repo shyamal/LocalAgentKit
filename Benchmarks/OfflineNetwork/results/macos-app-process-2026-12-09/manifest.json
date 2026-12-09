@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "retainedDate": "2026-12-09",
+  "runID": "BB1BEB8C-15C7-414A-A22F-C3D138FDA50C",
+  "baseRevision": "5574fcd14bfeab7e09fff76dc4f88a3958082ea7",
+  "captureScope": "macos-pid-effective-pid-outbound-all-interfaces",
+  "M10Verified": false,
+  "sourceHashesAtRetention": {
+    "Benchmarks/OfflineNetwork/Package.swift": "e73e5df465b96a4484d0416365f2f05ccb0d97416a1d7983ef6cc1bc628cc463",
+    "Benchmarks/OfflineNetwork/Sources/OfflineProbe/main.swift": "da588a8484fa9936eb845bbbcd2e84aa47cb3b1de04a8b381c42805cba82df79",
+    "Benchmarks/OfflineNetwork/run.py": "97292736b62b2fa6ad37d4dd6cd9d2b4ae566c698c6deba2b39f1df997c0ddf8",
+    "Benchmarks/OfflineNetwork/analyze.py": "3d5533566f8a2ebbf98f8cf23071f23eada7c7c6cb09b1eeee1c101889d14bcb"
+  },
+  "artifactSHA256": {
+    "before6.stdout": "db0df4f9010bbfc9e8dbc8b77a4c4c77e8888bf0fd142d3c1c498abd9cb7ef28",
+    "workload.stdout": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "before4.stdout": "54e330e1aca9f29aaf09d0498f8a7fb54313dc7c8549d325a575b3ecb25d375f",
+    "before4.stderr": "65799c78749441f2a6508e5c77278ede7e299cad74bfbc26fd2be2c6f514edcf",
+    "workload.stderr": "d20d13d29b8a6e5958c060cdee3b189d1f0f985ee8a160623418053514360133",
+    "before6.stderr": "257a33c6c0bdd96252d8f53c5b4099e87d375967b502a9a4816a863da6304f70",
+    "after6.stdout": "eccb6e0bb31c289e1583f613f6c2d51fee2b40d8a91f6ed1f5e47ea0bea73372",
+    "events.jsonl": "d6355f1b3d7c0afa0620e30747887f63195496618751dc9b85af762e89799188",
+    "after4.stdout": "ff7a0441089bea93da0575cab3bd519b43f21135627282bf5e0e2390103c5e2c",
+    "after4.stderr": "2e6589e37dcc77cf6ce0ab5a8b069ade5106a8c94ae38f9707b62a084452040c",
+    "run.json": "3e024ddcee793c76dce230a678dc023c5f77821a049276dd12c732f818368301",
+    "after6.stderr": "570fe32be12cfa66b1da5ace4d6579b01918c393cf82f06840fdba42b3581dc9",
+    "recorded-summary.json": "a596b2468b1b603ec3041cacd7053b89ea105eaa10df464930c666aa027f4f5c",
+    "native.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "summary.json": "0f721c80a53b6a43bcbd5697a54d5d0bd908fc6d9deb89a0fb1d69bd14d9f54a"
+  },
+  "provenanceLimits": "run.json records executable hash; executable hash matched the prepared local Release binary. Source hashes are recorded at retention, not trusted capture-time attestation.",
+  "replayAnalyzerSHA256": "2db99db4b924f14a88b8d2c2505a4f4da1e960a44fa4c7e537b198ba06eb4239"
+}

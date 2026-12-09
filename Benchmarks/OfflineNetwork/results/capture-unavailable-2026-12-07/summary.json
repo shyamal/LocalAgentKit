@@ -1,0 +1,24 @@
+{
+  "runID": "84E105BB-8FBB-4659-A5C6-A58FCA4B0ADD",
+  "observation": "inconclusive",
+  "outboundPacketCounts": {},
+  "inconclusiveReasons": [
+    "capture or workload incomplete",
+    "missing process identity",
+    "missing or reordered capture phases",
+    "native protocol incomplete or reordered",
+    "before4: capture missing",
+    "before6: capture missing",
+    "workload: capture missing",
+    "after4: capture missing",
+    "after6: capture missing",
+    "IPv4/IPv6 before/after positive controls not all observed"
+  ],
+  "M10Verified": false,
+  "limits": [
+    "Process/effective-process metadata filter only; OS-service traffic without matching attribution is excluded and delegated coverage is unproven.",
+    "Counts are packets, not HTTP requests. No-traffic observation is limited to this workload and window.",
+    "No iPhone/RVI, speech, vision, file-provider, custom-provider or whole-system verification.",
+    "Full M6-07 remains open even if the scoped app-process observation succeeds."
+  ]
+}

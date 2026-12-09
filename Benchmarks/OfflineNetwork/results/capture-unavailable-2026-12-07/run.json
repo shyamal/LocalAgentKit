@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "runID": "84E105BB-8FBB-4659-A5C6-A58FCA4B0ADD",
+  "status": "incomplete",
+  "scope": "macos-pid-effective-pid-outbound-all-interfaces",
+  "graceSeconds": 5,
+  "phases": [],
+  "captures": {},
+  "probeSHA256": "0e271995381672be5cdfa30b989a927692686092f905ac8b2cf4f1e4849ec548",
+  "failure": "Packet capture needs administrator authorization. Run sudo -v yourself in Terminal, then run this script there without sudo."
+}

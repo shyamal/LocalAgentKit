@@ -1,0 +1,12 @@
+{"pid":23062,"uptimeSeconds":65368.90392120834,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","schemaVersion":1,"wallSeconds":1796807755.6986551,"kind":"ready"}
+{"schemaVersion":1,"wallSeconds":1796807755.713994,"uptimeSeconds":65368.91926270834,"pid":23062,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","phase":"before4","kind":"phaseStarted"}
+{"phase":"before4","status":"completed","pid":23062,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","kind":"phaseEnded","schemaVersion":1,"uptimeSeconds":65368.919376750004,"wallSeconds":1796807755.71411}
+{"phase":"before6","pid":23062,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","kind":"phaseStarted","schemaVersion":1,"uptimeSeconds":65369.22920545834,"wallSeconds":1796807756.0238972}
+{"phase":"before6","status":"completed","pid":23062,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","kind":"phaseEnded","schemaVersion":1,"uptimeSeconds":65369.229414625006,"wallSeconds":1796807756.024111}
+{"phase":"workload","pid":23062,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","kind":"phaseStarted","schemaVersion":1,"uptimeSeconds":65369.53056283334,"wallSeconds":1796807756.325221}
+{"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","phase":"workload","schemaVersion":1,"turns":2,"wallSeconds":1796807757.371491,"uptimeSeconds":65370.576943500004,"status":"completed","kind":"phaseEnded","pid":23062}
+{"kind":"phaseStarted","phase":"after4","schemaVersion":1,"wallSeconds":1796807762.422316,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","uptimeSeconds":65375.62822816667,"pid":23062}
+{"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","phase":"after4","schemaVersion":1,"wallSeconds":1796807762.422494,"uptimeSeconds":65375.62840208334,"status":"completed","kind":"phaseEnded","pid":23062}
+{"kind":"phaseStarted","phase":"after6","schemaVersion":1,"wallSeconds":1796807762.724976,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","uptimeSeconds":65375.930910333336,"pid":23062}
+{"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","phase":"after6","schemaVersion":1,"wallSeconds":1796807762.725117,"uptimeSeconds":65375.931047625,"status":"completed","kind":"phaseEnded","pid":23062}
+{"schemaVersion":1,"pid":23062,"wallSeconds":1796807763.002948,"runID":"BB1BEB8C-15C7-414A-A22F-C3D138FDA50C","kind":"finished","uptimeSeconds":65376.20890316667}

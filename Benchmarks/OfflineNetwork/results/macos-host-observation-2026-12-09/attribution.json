@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "runID": "2E65EC09-7585-452E-A3D0-5D51E43C08C4",
+  "captureScope": "macos-isolated-host-outbound-all-interfaces",
+  "observation": "isolated-host-outbound-packets-observed",
+  "workloadOutboundPackets": 92,
+  "workloadMetadataFilteredPackets": 95,
+  "primaryPIDCounts": {
+    "probePrimaryPIDPackets": 0,
+    "otherPrimaryPIDPackets": 92,
+    "unparsedOrUnknownPrimaryPIDLines": 0
+  },
+  "primaryPIDMetadataFullyParsed": true,
+  "SDKCausalityEstablished": false,
+  "M10Verified": false,
+  "limits": [
+    "Primary PID is printed packet metadata, not effective/responsible-process attribution or executable identity attestation.",
+    "Other primary PIDs can include delegated SDK work; they are not automatically unrelated traffic.",
+    "Filtered packets are outside the capture selection and are not attributed by this summary.",
+    "Raw host traces remain private; this summary contains no process labels or network endpoints."
+  ]
+}

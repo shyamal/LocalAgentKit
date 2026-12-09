@@ -1,0 +1,12 @@
+{"wallSeconds":1796810781.2753592,"pid":25213,"kind":"ready","schemaVersion":1,"uptimeSeconds":68394.48441279167,"runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4"}
+{"kind":"phaseStarted","wallSeconds":1796810781.2903008,"runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","pid":25213,"schemaVersion":1,"phase":"before4","uptimeSeconds":68394.49935575}
+{"pid":25213,"phase":"before4","wallSeconds":1796810781.2904181,"status":"completed","schemaVersion":1,"kind":"phaseEnded","runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","uptimeSeconds":68394.49947033334}
+{"pid":25213,"phase":"before6","wallSeconds":1796810781.599677,"schemaVersion":1,"kind":"phaseStarted","runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","uptimeSeconds":68394.80873541666}
+{"pid":25213,"phase":"before6","wallSeconds":1796810781.5999,"status":"completed","schemaVersion":1,"kind":"phaseEnded","runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","uptimeSeconds":68394.80895295834}
+{"pid":25213,"phase":"workload","wallSeconds":1796810781.8997622,"schemaVersion":1,"kind":"phaseStarted","runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","uptimeSeconds":68395.108817875}
+{"schemaVersion":1,"phase":"workload","wallSeconds":1796810782.879503,"runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","uptimeSeconds":68396.0885615,"status":"completed","turns":2,"kind":"phaseEnded","pid":25213}
+{"uptimeSeconds":68401.13851183334,"kind":"phaseStarted","wallSeconds":1796810787.929439,"runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","phase":"after4","pid":25213,"schemaVersion":1}
+{"schemaVersion":1,"phase":"after4","runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","wallSeconds":1796810787.929543,"uptimeSeconds":68401.13861320834,"status":"completed","kind":"phaseEnded","pid":25213}
+{"uptimeSeconds":68401.44637329168,"kind":"phaseStarted","wallSeconds":1796810788.237297,"runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","phase":"after6","pid":25213,"schemaVersion":1}
+{"schemaVersion":1,"phase":"after6","runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","wallSeconds":1796810788.237506,"uptimeSeconds":68401.44657679167,"status":"completed","kind":"phaseEnded","pid":25213}
+{"schemaVersion":1,"runID":"2E65EC09-7585-452E-A3D0-5D51E43C08C4","pid":25213,"kind":"finished","uptimeSeconds":68401.72997079167,"wallSeconds":1796810788.520896}
