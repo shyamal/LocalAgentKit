@@ -22,6 +22,14 @@ The [independent developer validation procedure](../docs/developer-validation.md
 defines timing, code counting, evidence and a session report for both guides.
 No independent session has been recorded yet.
 
+## Migrate an existing Foundation Models feature
+
+The [migration guide](LocalAgentKitRuntime.docc/MigratingFromFoundationModels.md)
+compares direct platform calls with a bounded answer workflow, then covers tools,
+permissions, conversation migration, errors and host-owned responsibilities. The
+[compiled comparison](../Examples/FoundationModelsMigration) runs a scripted SDK
+path in the documentation workflow; native comparison remains opt-in.
+
 ## Build locally
 
 Use macOS with Xcode 27 and its full SDK selected. Xcode 27.2 (27B52) was used for

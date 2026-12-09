@@ -115,6 +115,10 @@ application-supplied model backend; no MLX model or weights are bundled.
 Conversation checkpoints are available through explicit restore/save calls;
 broader multimodal support remains roadmap work.
 
+For existing platform integrations, see the
+[Foundation Models migration guide](Documentation/LocalAgentKitRuntime.docc/MigratingFromFoundationModels.md)
+and its [runnable comparison](Examples/FoundationModelsMigration).
+
 ## Examples
 
 [Reference applications by use case](Examples/README.md) maps the personal, PDF

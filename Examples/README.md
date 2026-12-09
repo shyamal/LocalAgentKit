@@ -43,6 +43,9 @@ content outside an SDK agent run; setup and file selection are host-owned action
 - [CustomTool](CustomTool): temperature conversion, argument validation and tests;
   begin here to implement an application-owned tool.
 
+- [FoundationModelsMigration](FoundationModelsMigration): direct platform calls
+  beside a bounded SDK answer workflow; scripted by default, native paths opt-in.
+
 ## Measurement utilities
 
 EmbeddingProbe, MultimodalProbe, PlanningProbe and AgentResourceProbe are developer
