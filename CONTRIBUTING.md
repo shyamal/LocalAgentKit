@@ -111,3 +111,10 @@ For new tools or model providers, the [M13 tracking policy](docs/community-contr
 explains capability identity, merge evidence and maintainer review. Credit stays
 in public PR history; the ledger is a reviewed repository subset, not a ranking
 of contributors. Do not add sample adoption rows or infer affiliation from labels.
+
+## Refusal and context-limit reports
+
+Use the model-behavior issue template for a small redacted reproduction. The
+[M14 tracking policy](docs/issue-signal-tracking.md) explains classification,
+duplicates and observation limits. Avoid sharing private prompts/documents;
+issue volume is a triage signal, not a runtime failure rate.
