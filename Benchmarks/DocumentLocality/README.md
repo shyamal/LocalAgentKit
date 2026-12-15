@@ -1,13 +1,15 @@
 # Document-locality verification — M6-08 / M11
 
 Status: **selected SDK dataflow boundaries verified with synthetic canaries;
-full M11 not verified**. M6-07 remains open as requested. These checks do not
+full M11 not verified**. An additional opt-in native Mac canary now passes
+with real NaturalLanguage embeddings and FoundationModelProvider (see below).
+M6-07 remains open as requested. These checks do not
 replace traffic capture, OS-service attribution, independent security review or
 physical host-app privacy acceptance. No real user documents are read or exported.
 
 ## Scope and observed flow
 
-The standalone test package imports the existing SDK as a consumer, without
+The six default dataflow checks import the existing SDK as a consumer, without
 changing public APIs, defaults or library sources. Each test uses a fresh private
 mode-0700 temporary fixture directory and a random ASCII canary. Real local vector,
 SwiftData conversation and note stores are used. The embedding/model callbacks and
@@ -79,6 +81,41 @@ to run these consumer-side tests without model assets or capture privileges;
 hosted CI has not been observed. No SwiftData network or backup behavior is
 certified merely because these tests pass. Tests use macOS real stores; no physical
 iPhone lifecycle or file-picker/privacy UI check was performed for this task.
+
+## Opt-in native document canary (2026-12-14)
+
+`NativeCanaryTests` uses a new private synthetic text fixture and random canary,
+real `NLEmbeddingProvider`, a persisted/reopened `FileVectorStore`, one explicit
+read-only search step and one bounded native answer request. A forwarding wrapper
+records only whether token-counting and generation inputs contain the canary;
+it does not replace native generation or save raw requests/answers in the report.
+The canary reaches the generation boundary, completed native text reaches RAM
+conversation memory, source bytes remain unchanged, and the persisted vector
+copy survives explicit source deletion. This confirms the need to account for
+derived copies, not just the original file.
+
+```bash
+# Requires supported Mac, local model and embedding assets; intentionally opt-in.
+LOCALAGENTKIT_NATIVE_LOCALITY_TESTS=1 swift test \
+  --package-path Benchmarks/DocumentLocality --filter NativeCanaryTests
+```
+
+The check passed normally and with test-process sockets denied on macOS 27.2.1
+(26B131), Xcode 27.2 (27B52). Provider malformed-output retries and planner repairs
+are disabled; a refusal/unavailable model is a real failed opt-in check, not
+a synthetic fallback. Embedding dimensions come from the active local adapter;
+no sentence-versus-word fallback identity or quality claim is inferred.
+The default suite now registers seven functions, with this native function skipped
+unless explicitly enabled. Six asset-free checks also pass under Thread Sanitizer;
+the native run was not instrumented with Thread Sanitizer.
+
+No packet capture, OS-service attribution, whole-filesystem tracing, native export
+UI, physical iPhone acceptance, persistent native conversation checkpoint or
+secure-erasure guarantee is added. Socket denial does not cover existing OS
+services or prove zero attempted requests. Native answer correctness is not scored.
+No export folder in the fixture is only a fixture-tree observation.
+See [native verification](native-verification-2026-12-14.json); the older
+`verification.json` remains the dated recording-provider evidence.
 
 ## Remaining M11 evidence
 

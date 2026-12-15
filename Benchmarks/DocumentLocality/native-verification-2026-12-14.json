@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "baseRevision": "727c667ebd700cb653a1df991f0e8566141ba75c",
+  "scope": "native Mac synthetic document dataflow; not full M11 proof",
+  "M11Verified": false,
+  "M6_07Status": "open",
+  "operatingSystem": "macOS 27.2.1 (26B131)",
+  "xcode": "Xcode 27.2 (27B52)",
+  "architecture": "arm64",
+  "hardwareModel": "not collected",
+  "defaultRegisteredFunctions": 7,
+  "defaultNativeFunctionsSkipped": 1,
+  "defaultChecks": "passed",
+  "defaultThreadSanitizer": "passed; native disabled",
+  "nativeFunctions": 1,
+  "nativeNormal": "passed",
+  "nativeTestProcessSocketDenied": "passed",
+  "nativeThreadSanitizer": false,
+  "model": "FoundationModelProvider(maxDecodingRetries: 0), forwarding boundary wrapper",
+  "embedding": "NLEmbeddingProvider; active local sentence/word fallback not separately identified",
+  "nativeGenerationBoundaryCallsPerRun": 1,
+  "tokenCountingInputContainsCanary": true,
+  "generationInputContainsCanary": true,
+  "completedNativeAnswerInConversationMemory": true,
+  "originalSourceBytesUnchangedBeforeDeletion": true,
+  "persistedVectorCanarySurvivesSourceDeletion": true,
+  "testReportRetainsCanaryOrAnswer": false,
+  "networkTrafficCapture": false,
+  "osServiceAttribution": false,
+  "wholeFilesystemTracing": false,
+  "physicalDeviceAcceptance": false,
+  "nativeExportUIAcceptance": false,
+  "sourceSHA256": {
+    "Benchmarks/DocumentLocality/Tests/DocumentLocalityTests/NativeCanaryTests.swift": "f43b506220a68c1e0d70df81dd84f045a9a0e1658c302607ecc1a1326ac36577"
+  },
+  "localLogSHA256": {
+    "default": "23c8830fe8f774ceb17fb7493f21f00a16faf52350f541bdaf6bb733201cd5e8",
+    "native": "2555832689426631a2d246675f7e2d1b9bfbecb9f856fa297ed496d0febdde1e",
+    "nativeSocketDenied": "49b4580e4a757e4becd2607129e27347ada6c7d8215b5f14abd17afeaac98d1e",
+    "defaultThreadSanitizer": "e97d0e433d77cf15c66e8205726e483c59a46d2e34391b7d700475231dfcbc95"
+  },
+  "limits": [
+    "Canary input boundary and nonempty native response are checked; answer correctness is not scored.",
+    "No folder under fixture exports is not a whole-filesystem write or egress trace.",
+    "Test-process socket denial does not cover delegated OS services or prove zero attempted traffic.",
+    "Temporary fixture cleanup requests no secure erasure; platform caches/logs/backups are untraced.",
+    "Native conversation memory is RAM-only here; native checkpoints and host export consent remain unverified.",
+    "Results are scoped maintainer observations, not independent privacy certification."
+  ]
+}
