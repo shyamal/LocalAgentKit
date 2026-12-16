@@ -90,6 +90,38 @@ struct NativeCanaryTests {
       await memory.history().contains { $0.role == .assistant && $0.content == response.text })
     #expect(try Data(contentsOf: source) == original)
     #expect(!FileManager.default.fileExists(atPath: root.appendingPathComponent("exports").path))
+    // Native completion stays in RAM until the host explicitly checkpoints it.
+    let expectedHistory = await memory.history()
+    let checkpointURL = root.appendingPathComponent("native-conversation.store")
+    let checkpointStore = try SwiftDataConversationStore(storage: .file(checkpointURL))
+    let conversationID = UUID()
+    #expect(try await checkpointStore.load(conversationID: conversationID) == nil)
+    try await memory.checkpoint(
+      to: checkpointStore, conversationID: conversationID, networkPolicy: .never)
+    await memory.reset()
+    #expect(await memory.history().isEmpty)
+    // A separate store instance reads the checkpoint after RAM reset.
+    let reopenedCheckpoint = try SwiftDataConversationStore(storage: .file(checkpointURL))
+    let restored = try await ConversationMemory.restore(
+      from: reopenedCheckpoint, conversationID: conversationID, networkPolicy: .never)
+    #expect(await restored.history() == expectedHistory)
+    #expect(
+      await restored.history().contains { $0.role == .assistant && $0.content == response.text })
+    // Conversation identity isolates records; this is not OS-account authorization.
+    let otherID = UUID()
+    #expect(try await reopenedCheckpoint.load(conversationID: otherID) == nil)
+    let other = try await ConversationMemory.restore(
+      from: reopenedCheckpoint, conversationID: otherID, networkPolicy: .never)
+    #expect(await other.history().isEmpty)
+    #expect(await model.generationCalls == 1)
+    // Delete the logical checkpoint, then restore without reconstructing or replaying a turn.
+    try await reopenedCheckpoint.delete(conversationID: conversationID)
+    #expect(try await reopenedCheckpoint.load(conversationID: conversationID) == nil)
+    let deleted = try await ConversationMemory.restore(
+      from: reopenedCheckpoint, conversationID: conversationID, networkPolicy: .never)
+    #expect(await deleted.history().isEmpty)
+    #expect(await model.generationCalls == 1)
+    #expect(!FileManager.default.fileExists(atPath: root.appendingPathComponent("exports").path))
     // Explicit source deletion does not delete a derived vector snapshot.
     try FileManager.default.removeItem(at: source)
     let afterDeletion = try FileVectorStore(

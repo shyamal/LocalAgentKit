@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "baseRevision": "a5f3fde6a2149e2c0401a6aab190b3952a1dc96d",
+  "scope": "native synthetic completed-answer checkpoint/restore in private Mac fixture; not full M11",
+  "M11Verified": false,
+  "M6_07Status": "open",
+  "operatingSystem": "macOS 27.2.1 (26B131)",
+  "xcode": "Xcode 27.3 (27C47)",
+  "architecture": "arm64",
+  "defaultRegisteredFunctions": 7,
+  "defaultNativeFunctionsSkipped": 1,
+  "defaultAssetFreeChecks": "passed",
+  "nativeNormal": "passed",
+  "nativeTestProcessSocketDenied": "passed",
+  "newThreadSanitizerRun": false,
+  "model": "FoundationModelProvider(maxDecodingRetries: 0), forwarding boundary wrapper",
+  "checkpointStore": "SwiftDataConversationStore(storage: .file(...)) in private temporary fixture",
+  "checkpointAbsentBeforeExplicitSave": true,
+  "completedNativeHistoryRestoresExactlyAfterRAMResetAndStoreReopen": true,
+  "differentConversationIDRestoresEmpty": true,
+  "logicallyDeletedCheckpointRestoresEmpty": true,
+  "nativeGenerationBoundaryCallsThroughRestore": 1,
+  "vectorCanaryStillPresentAfterSourceAndCheckpointDeletion": true,
+  "sourceBytesUnchangedBeforeExplicitDeletion": true,
+  "reportRetainsNativeAnswerOrCanary": false,
+  "independentProcessRestart": false,
+  "osAccountAuthorizationCheck": false,
+  "networkTrafficCapture": false,
+  "osServiceAttribution": false,
+  "wholeFilesystemTracing": false,
+  "physicalDeviceAcceptance": false,
+  "exportConsentUIAcceptance": false,
+  "sourceSHA256": {
+    "Benchmarks/DocumentLocality/Tests/DocumentLocalityTests/NativeCanaryTests.swift": "64fa1f46e3f11599c9c795f2666da4e36dfb65881ce177740a8128c14148add7"
+  },
+  "localLogSHA256": {
+    "default": "2cb80f1571555519d85f010988295ca33f6f289d2f072ab7bcfff8b8bf029f74",
+    "native": "8fb8fd0e118ed5bc70623f2022ec9ae0a8872b7287ec6bd61325297a5b23b1c6",
+    "nativeSocketDenied": "2619f1b321c9d87585fb9d6d5a6a8096a16378f99d66fdf41db47623b601d2cd"
+  },
+  "limits": [
+    "New store instance in one process is not a cold application restart.",
+    "Conversation-ID separation is not OS-account authorization.",
+    "Explicit checkpoint API invocation is a host action, not human consent UI acceptance.",
+    "Logical deletion does not erase restored RAM, derived vectors, WAL, backups or platform caches.",
+    "Test-process socket denial does not establish silence of delegated OS services or zero attempted traffic.",
+    "No native answer correctness, latency change, release readiness or independent privacy certification is claimed."
+  ]
+}

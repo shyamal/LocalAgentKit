@@ -117,6 +117,36 @@ No export folder in the fixture is only a fixture-tree observation.
 See [native verification](native-verification-2026-12-14.json); the older
 `verification.json` remains the dated recording-provider evidence.
 
+## Native checkpoint and restore (2026-12-16)
+
+The same opt-in check now takes the real completed answer through an explicit
+`ConversationMemory.checkpoint` into a private fixture's file-backed
+`SwiftDataConversationStore`. Before checkpointing, the conversation ID has no
+stored record. After checkpoint, RAM reset and a separate store instance reopen,
+restoring that ID exactly reproduces the completed history and native answer.
+A different conversation ID has no record and restores empty. Logical deletion
+then makes the original ID restore empty too. Generation remains at one call
+throughout; restore does not invoke another run or resume an action.
+
+This extended flow passes normally and with test-process sockets denied on
+macOS 27.2.1 (26B131), Xcode 27.3 (27C47). The default suite still runs its six
+asset-free checks and skips the native function. All 179 Python tests, strict
+standalone Swift format and layering checks pass. Native/checkpoint correctness
+is observed in a single process with a new store instance, not a killed/restarted
+app or a physical phone. No new Thread Sanitizer or root SDK/coverage run is
+claimed for this standalone-test extension.
+
+Conversation-ID separation is record addressing, not OS-account authentication.
+The test explicitly chooses to persist data; it does not implement an end-user
+checkpoint/export consent UI. Deleting the logical checkpoint leaves any already
+restored RAM object and vector copies under separate ownership, and does not
+prove WAL/cache/backup erasure. There is still no packet capture, OS-service
+attribution, whole-filesystem trace or cloud-volume verification. M11 remains
+unverified. The original dated native evidence is retained; the current
+[checkpoint verification](native-checkpoint-verification-2026-12-16.json) includes
+new source/log hashes and actual toolchain identity. No native prompt, answer or
+canary is copied into that report.
+
 ## Remaining M11 evidence
 
 M6-08 remains unchecked. Before a complete privacy claim, agree the supported
